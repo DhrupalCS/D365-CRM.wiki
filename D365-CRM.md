@@ -43,6 +43,11 @@
 * So you can do very high level activities by using this admin center.
 * Every organization is going to have many environments.
 
+### What is Environment?
+* A Power Platform environment is a space to store, manage, and share your organization's business data, apps, chatbots, and flows.
+* It also serves as a container to separate apps that might have different roles, security requirements, or target audiences. 
+* One environment can have many solutions, and one solution can be imported to many environments.
+
 ### Create new Environment
 * Create & Save
 * Open that Instance
@@ -121,3 +126,38 @@
 
 * we also have something called AI Builder. We'll discuss this later and we have data connectors. We can integrate with other applications using data connectors, and we also use Office 365 and Azure along with the Common Data Service. So together all these products we consider as Microsoft Power platform, you just need to have this rough idea on this keyword.
 
+### Model-driven Vs Canvas Apps
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/7b6427e1-134a-4621-b406-ce7d5a7bc8c5)
+
+* Model driven means you don't have full control over the UI. Of course you can customize the UI and you also get the default or standard UI, which is very good for most of the applications.
+
+### Introduction to Model Driven Apps
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/1ac1157b-3023-479c-a736-0e1259f350bc)
+
+* if you want to open the list of apps or can see CDS, there are several ways
+1. home.dynamics.com
+2. make.powerapps.com
+
+* **What is the benefit of building a model-driven app?**
+* The benefits of building a model-driven app are component-focused design, no code required, complex responsiveness with similar UI across multiple devices, and apps can be distributed as solutions.
+
+### Introduction to Dataverse (Formerly known as CDS)
+* **Terminology changes in Dataverse**
+* Microsoft has updated the terminology. Common Data Service (CDS) has been renamed to Microsoft Dataverse
+* There are no more entities, attributes, records, etc. Here is a list of all the terminology updates:
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/22c1d389-8a9b-40c4-b8eb-09cd9473d656)
+
+### Components of Dataverse
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/ced0c06b-9ac4-4716-a00a-8e60f3756ff2)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/e729e60d-ca63-4ee3-a768-3cf081403cae)
+
+### Solutions/common data service solution.
+* A solution is a group of configurations or customizations of common data service components.
+* Solutions are used to transport apps and components from one environment to another or to apply a set of customizations to existing apps.
+* A solution can contain one or more apps as well as other components such as site maps, tables, processes, web resources, choices, flows, and more.
+* The main use of a solution is if you have multiple instances.
