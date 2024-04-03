@@ -52,4 +52,72 @@
 * As you can see the options left side called sitemap too.
 * Try to play with Accounts & Contacts.
 
+### Introduction to Dynamics 365
+* Dynamics 365 is a common brand name given to both CRM and ERP offerings by Microsoft.
+
+### CRM
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/23b7a88f-af97-4fd4-814e-0272bc1808a9)
+
+* CRM stands for Customer Relationship management.
+* Those functions within the company that deal with the customers store customer data or that interact with the customer.
+* So those modules within the organization are called customer relationship management modules, and we also call it as customer engagement.
+* So customer engagement, customer relationship management, both are like synonyms.
+* So these modules deal with customer data and the goal of these modules is to drive customer satisfaction.
+
+* So for example, sales module, customer service, module, marketing module, or to maintain the customer relationships, we use customer relationship management software.So in the market, you might have seen a lot of competitors such as Salesforce, SAP CRM or Oracle CRM. So from Microsoft we have Dynamics 365, which is built on common data service.
+
+* **Example**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/6c0efc50-dc32-40b2-9611-4d4d72fa18cb)
+
+* So if you carefully see even in the sales module, customer service module marketing module, we store customer data. I'll give you an example of let's say there is a bank, So bank can use CRM software for these scenarios.
+* For example, Contoso Bank can build marketing application to manage leads and to send out emails and offers. Then they are going to choose a marketing module of dynamics 365. or Contoso Bank can build a sales application that processes credit card applications like for example, credit card applications, approvals, communication mechanism and the back end integrations.
+* So this could be a classic example of using sales module of dynamics 365 In a similar way, Contoso Bank can deploy support software to manage the issues of customers so that customers can raise the tickets or incidents. So in this scenario, Contoso Bank can use service module of dynamics 365.
+
+### ERP
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/7d9dcda9-4ad1-4d0e-afd8-2399ed209bcd)
+
+* So the ERP stands for Enterprise Resource Planning.
+* Again, this is very generic keyword.
+* It is not Microsoft specific keyword. This is in fact industry specific keyword.
+* Typically ERP also includes those modules that don't interact with the customers.
+* For example, think about finance module. So in the finance module you don't interact with the customers directly or you don't store the customer data. Of course we store the invoices, we might store the orders, but it is not our primary customer data.
+* I can give you another example of HR in the module. You don't need to store customer data or customer interactions, so all these modules are considered to be part of ERP.
+
+* **CRM Modules**
+1. Sales
+2. Customer Service
+3. Field Service
+4. Marketing
+
+* **ERP Module**
+1. HR
+2. Finance
+3. Supply Chain Management
+4. Commerce
+
+### CDS
+* It’s a core part of many of Microsoft’s cloud applications.
+* Common Data Service lets you securely store and manage data that's used by business applications. Data within Common Data Service is stored within a set of entities. An entity is a set of records used to store data, similar to how a table stores data within a database.
+
+* The Common Data Service (CDS) is a cloud-based, low-code Data Service AND App Platform. The advantage of this ecosystem that Microsoft has built up is that through the Common Data service, you can leverage the security and connectivity that is embedded in all Microsoft services.
+
+
+* **What is the difference between common data service and Dataverse?**
+* The core functionality didn't change - Dataverse does the same thing that CDS did; but, some of the terminology in Dataverse was updated to "be more intuitive and make its usage more productive", with these updates being rolled out across Microsoft Power Platform.
+
+### Power Platform.
+
+* Power platform is ecosystem of Ford products.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/b379b7c0-a008-4967-bb39-cb7887b799a6)
+
+1. Power Apps & Dynamics 365(CDS) - we have Power Apps and Dynamics 365, which is powered by common data service.
+2. Power Automate -  this is also another product from Microsoft, formerly Microsoft Flow, and this is used to build our workflows and to build even integrations. For example, if you want to transfer data from one application to the other application so you can use power automate. So this has triggers, this has actions. Even complex business logic can be automated by using power automate.
+3. Power BI - Power BI You might probably know this is one of the most popular products of Microsoft and it is used for reporting and business intelligence. So this is again a SaaS tool. It is cloud only software so we can integrate our data from power apps and Dynamics 365 or CDS database and build a complex reports with the tools that are available inside Power BI.
+4. Power Virtual Agents - This is for building the bots. For example, the bots can be used inside the chat window so that you can talk to customers. You can configure those bots as well as this picture shows you that, you know, these products work together and they leverage common data service in the back end.
+
+* we also have something called AI Builder. We'll discuss this later and we have data connectors. We can integrate with other applications using data connectors, and we also use Office 365 and Azure along with the Common Data Service. So together all these products we consider as Microsoft Power platform, you just need to have this rough idea on this keyword.
 
