@@ -7,10 +7,31 @@
 
 * **It includes:**
 
-1. Microsoft Dynamics 365 For **Sales **to help companies improve Sales.
+1. Microsoft Dynamics 365 For **Sales** to help companies improve Sales.
 2. Microsoft Dynamics 365 For **Customer Service** to help companies improve their customer support & experience.'
 3. Microsoft Dynamics 365 For **Project Service Automation** for managing end to end projects and
 4. Microsoft Dynamics 365 For **Field Service** to manage Mobile workforce of the companies.
+
+### Microsoft Dynamics 365 For Sales
+* Microsoft Dynamics 365 is designed to support the sales process from acquiring a new lead through the close of a sale. CRM has a place to store the contact information for new leads, a place to track the follow-up communications (such as Phone Calls, Emails, and Appointments), and the ability to qualify a Lead into an Account, Contact, and Opportunity.
+
+* **Terminologies:**
+
+1. **Account**: Organization; Includes Customer, Vendor, Partner, Affiliate or Other.
+2. **Contacts**: Individual; Associated with maximum one account (through contact form).
+3. **Leads**: Prospect (Potential Customer/ Potential Sale).
+4. **Opportunities**: Potential Sale (Created when lead is almost ready to buy product or service).
+5. **Quote**: Document for customer/prospect; Contains information about Product, Quantity, Pricing, Payment terms and other important details.
+6. **Order**: Confirmation from customer/ prospect on buying a product.
+7. **Invoices**: Document containing billing information.
+8. **Competitors**: Information about competitors. So that you can keep track of them and win.
+9. **Sales literature**: Centralized repository for sales related documents. Contains Brochures, Product Guides, Competitors information, Pricing and Discounts, Sales documents, etc.
+10. **Product Catalog**: Collection of Products and their pricing information.
+11. **Goals**: Used to keep track of progress on achieving target revenue.
+12. **Goal Metrics**: Explains how the goal number or figure I measured.
+
+* **Process Flow:**
+
 
 * **Earlier**
 
@@ -143,6 +164,9 @@
 * **What is the benefit of building a model-driven app?**
 * The benefits of building a model-driven app are component-focused design, no code required, complex responsiveness with similar UI across multiple devices, and apps can be distributed as solutions.
 
+### Power Platform Admin Center
+* admin.powerplatform.com
+
 ### Introduction to Dataverse (Formerly known as CDS)
 * **Terminology changes in Dataverse**
 * Microsoft has updated the terminology. Common Data Service (CDS) has been renamed to Microsoft Dataverse
@@ -160,4 +184,65 @@
 * A solution is a group of configurations or customizations of common data service components.
 * Solutions are used to transport apps and components from one environment to another or to apply a set of customizations to existing apps.
 * A solution can contain one or more apps as well as other components such as site maps, tables, processes, web resources, choices, flows, and more.
-* The main use of a solution is if you have multiple instances.
+* The purpose or main use of a solution is if you have multiple instances.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/0a208c40-d740-4a17-8b6f-237dcfe283de)
+
+* So let's say you have done your customizations on development and instance and you want to migrate all those customizations or all those changes to those entities, to the new environment, let's say production.
+* So then we export the solution. So solution is kind of a file here. Okay?
+* So you will get a physical file of our customized components and you export from the dev environment, you import that into the production environment.
+* So in that way we migrate the customizations that we do in one environment to the others. So this is what we do during the deployment.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/caa3e653-abab-44e1-b1d1-1275c0244d87)
+
+### What does Solution Contain?
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/17cbbb5b-1778-43f9-b8c9-148f29708b14)
+
+* Security - security related stuff like security roles and other security configurations
+* Settings - like system settings. We have like date settings and language settings, the number settings, right email settings.
+* Source Code - source code that you build like plugins.
+* Plugins are nothing but custom code that you write to extend the behaviour of the platform and custom workflows also, so you can extend the workflows which are there in the dynamics 365 slash power apps and 
+* also we have JavaScript that you can write and html also we have so we have a lot of custom code that you can write to extend the business logic of the product. Even that can be part of your solution. 
+* So you don't need to do these things on in every environment. So you do it in one environment like dev and you migrate it to all other environments during the deployment process.
+
+### Types of Solution
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d8e9d59a-a032-426e-a966-7363abbf90ba)
+
+* Default Solution - So a default solution is the solution that is there in each environment or each instance. So this is the solution that is given each instance. So within the default solution it will have all the customizable components of common data service.
+* Contains all components of CDS.
+* Components are customizable.
+* Can be used in managed & unmanaged Solutions.
+
+### Creating Solution and Publisher
+* To create a solution, we need one component called publisher.
+
+* **Tips**
+1. Don't customize the default solution directly.
+2. Always create a new solution before you begin the project.
+
+* So before you create a custom solution, we use an entity called Publisher.
+
+* **Publisher**
+1. A publisher is nothing but the profile of the company owning the solution.
+* So, for example, let's say in this one for our case study, Northwind is going to build the solution, right? You know, for themselves. So here Northwind profile is publisher. Okay, so profile of the company is nothing but like the company name, the company address and other contact details and event description.
+2. Each solution requires a solution publisher. Otherwise you cannot create a solution.
+3. Publisher provides a common customization prefix and the option value prefix.
+
+### Creating a Model-Driven app
+
+* A model driven app provides a user interface for your tables in the dataverse(CDS)
+* The advantage of model driven app is that it provides a consistent UI for all the tables inside your Dataverse or CDS. So it provides rich components and functional focused, unified interface even for your custom entities as well.
+*  Another advantage is these apps support responsive UI, which means that you can access the same app across devices which are having different form factors. And another benefit is it provides a robust design capability and obviously you can also extend the model driven app by using customizations and configurations and you can also add custom HTML as well.
+* Go to make.powerapps.com
+* Create App
+
+### Command Bar in Modern App Designer
+* **Types**
+1. Main Grid
+2. Main Form
+3. Subgrid View
+4. Associated View
+
+* Go to Power Apps - Accounts - Edit Command Bar - After edit or add then save & Publish & to test go to app & refresh the app.
+* In Action Tab while add command - Regarding Formula - Launch("https://google.com") - so when it gets a click this works.
