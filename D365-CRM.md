@@ -286,7 +286,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 9. Image
 10. File
 
-* **Customize or Create**
+* **Customize**
 1. Go to Solutions - select he solution you created 
 2. You can the no. of tables shows there.
 3. Select any 1 table - Account
@@ -294,3 +294,12 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 5. Go to app - Go to that table - Account - Go any name coz all forms are same in all name.
 6. EG - I selected Datum Name - in that you'll get multiple forms - check particular form name - which is also account
 7. again go to solutions - Select that form & drag that column wherever you want.
+
+* Creating Custom Table
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/2d384396-31a0-4904-948f-4c460487454e)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/e3ea198e-d252-4a93-afb5-d36673c0aa78)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/c0be05ba-7690-43e4-9542-8219febde158)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/170da134-b1df-4b28-bcf7-7800c81981eb)
