@@ -295,11 +295,88 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 6. EG - I selected Datum Name - in that you'll get multiple forms - check particular form name - which is also account
 7. again go to solutions - Select that form & drag that column wherever you want.
 
-* Creating Custom Table
-![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/2d384396-31a0-4904-948f-4c460487454e)
+### Creating Custom Table
+
+
+* ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/2d384396-31a0-4904-948f-4c460487454e)
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/e3ea198e-d252-4a93-afb5-d36673c0aa78)
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/c0be05ba-7690-43e4-9542-8219febde158)
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/170da134-b1df-4b28-bcf7-7800c81981eb)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/b8ca668a-5029-428f-8210-08931b9b89dd)
+
+
+* Here we have enable attachments. Attachment is nothing, but you have the ability to attach files to this record. And remember, all these files are stored within the dataverse.
+* So if you enable this functionality.It is not SharePoint integration. Okay, so that is different than this one. So if you enable this, the users can attach files to the expense request. And the downside of this is those files are stored within the Dataverse database.
+* So it consumes your, the limited space available in your Dataverse So you have to be aware of that.
+* And the other alternative is in most scenarios we enable SharePoint integration or OneDrive integration.So that we don't want to consume the database capacity of Dataverse.
+
+* **SharePoint Integration**
+* SharePoint Server integration enables document management capabilities in Dynamics 365 for Customer Engagement. There are two aspects to SharePoint Server integration: Setting up SharePoint integration. A system administrator sets up a SharePoint Server environment.
+
+* **Primary Column**
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/09c04f07-8e57-4660-b654-6b45a136ef74)
+
+* Put Primary Column name - So primary column, as I said, is a face of that table which is used to identify from the user interface.
+* So the primary column is nothing, but you can set this as one of the columns.
+* For example, if you go to. So if you go to our requirement document, we need to create these fields on the expense request, for example. Title description. Total amount. Right?
+* So we will be creating custom columns or custom attributes within that table, right? So among this you can designate one attribute as its primary column.
+* So I'm going to keep title as primary column because this is more appropriate here.
+* So what exactly is primary column? - Primary column is nothing, but it's like a face of that record.
+* Again, don't confuse this primary column with primary key. Primary key is your database property, guys. It's a database table property.
+* So, for example, every table should have a primary key, right? So that is the primary key. So Microsoft by default creates that. You don't need to create it. So don't worry about the primary key. In fact, I'll show you the primary key later on. So by looking at the title, we can say, okay, this is the expense request.
+
+* **Example**
+* So I'll give you one other example. If you are creating a custom table called credit card, okay, so you want to store credit cards and so you have to create a table, right? So what is the most likely field that you designate as primary column? Is it a credit card number? Is it name on the credit card or is it cvv or date? Right. So most likely it would be either credit card number or name on the credit card. Right. So that is the primary column.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/63f7e830-294b-4647-9cbd-639d18c3db17)
+* if you are curious, if you want to know the primary key, you can identify the primary key here. Okay. Here you see expense request. The name is nw_ExpenseRequestID. This data type is unique identifier, which is nothing but globally unique identifier, which is the 32 digit hexadecimal number. So you don't need to worry about it because system automatically creates it. So whenever you create a new record, a primary key of that record is automatically created, right?
+
+* **Forms**
+* System creates some basic forms. Go to forms.
+
+* You go to Main and here you see the default form. This is the default form created by the system when you create a new table.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/46c68ed6-df6a-428a-9146-e1cfbcf66dec)
+
+* **Adding Tables to the Application**
+
+* Going back to the solution now, go back to the home page of make.powerapps.com. And in order to customize the app, you have to first go to the apps here. Write and locate expense app. And click on edit here. 
+* Click new page from site map, select existing app. Publish Play.
+
+* **Creating Attributes**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d71e8d03-a907-40c7-8f9d-2b3e215d2338)
+* **Expense Request**
+
+1. Title - Already created as primary column.
+2. Description - Need to create
+3. Total Amount - Would be calculated from Item Amount from Expense Item Table which is yet to be created. (So Skipping)
+4. Client - We store customer companies in account entity, so we already have account entity, so we don't need to create that, but we have to relate account entity to expense request, which is discussed in the relationships. (So Skipping)
+5. Created on - If you go back to the list of attributes/Columns you see created on here. This is one of the default attributes which you will get when you create the entity.
+6. Approval Date - Need to create - check datatype
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/219e3dfe-a2a7-4dd1-8258-a1edfd29a7eb)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/0206c62f-8c2d-4f83-902d-9fdc13a1cd69)
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/5e8a4c5c-04bc-42fb-9352-5cdab52dc0c0)
+
+7. Status - It is a kind of picklist. So within the list of attributes, there are two attributes called status and status reason. So these two attributes are given by the product so that you can handle the status of the record, but which one you customize. That is the question.
+* First, you need to understand status and status reason. There is some hierarchy between status and status Reason. These two attributes are kind of related. If you open the status, let's see what kind of values we have. Edit We have active, inactive. Okay, and let us open the status reason. So here also we have active inactive, which is like this. So status is related to status reason.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/92f5e7d5-2a0f-486b-9090-5f5f05a43256)
+
+* Now go to Statusreason attributes and edit and add active ones & inactive ones an save.
+* Go to app & Add those attributes and created a record or row.
+
+### Form Structure
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/288d7906-6df2-4a88-8b53-9bb19505ce02)
+
+* to add new things on forms, add component on that form. Use properties and all to set. & then you can drag attributes/columns into that.
+
+### Custom Entity and Option Sets
+
