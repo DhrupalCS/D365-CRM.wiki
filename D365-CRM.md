@@ -32,6 +32,29 @@
 
 * **Process Flow:**
 
+Step 1: **Capture Lead** - Create Lead.
+
+Step 2: **Account Creation** - Information captured of a company or company details become Account after lead qualification process.
+
+Step 3: **Contact Setup** - Information captured of an individual in a lead becomes Contact after lead qualification process.
+
+Step 4: **Opportunity management** - Once Lead shows interest in product and ask for more information Qualify the lead. Now the Lead becomes an Opportunity.
+
+Step 5: **Product Catalog** - Add all the information about products and their pricing.
+
+Step 6: **Quote Management** - Create Sales Quote.
+
+Step 7: **Order Management** - Once the customer accepts everything mentioned in Sales Quote and confirms, convert quote to order.
+
+Step 8: **Close Opportunity**.
+
+Step 9: **Invoice Management** - Create Sales Invoice and send it to the customer.
+
+Step 10: **Sales Business Process** - Business can define a process flow so that sales user will follow the guided process without any confusion.
+
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/058b9f2e-742b-4eaf-816a-9ace45592f93)
+
 
 * **Earlier**
 
@@ -246,3 +269,28 @@
 
 * Go to Power Apps - Accounts - Edit Command Bar - After edit or add then save & Publish & to test go to app & refresh the app.
 * In Action Tab while add command - Regarding Formula - Launch("https://google.com") - so when it gets a click this works.
+
+### Customizing an Existing Table
+* you have two options to customize the entity, whether you can customize the existing entity, which is already part of common data service, or you can create a brand new custom entity.
+* An entity has a set of attributes which are nothing but a table and table column. So each attribute represents a data item of particular type, we call it as a data type also.
+
+### Datatypes
+1. Single line of text - Simple text in a single line
+2. Multiple line of text - Ex - Store Description
+3. Whole Number - Integer Value
+4. Currency - Store Monetary values - CDS supports multiple currencies. So we have currency conversion also and currency symbol also.
+5. Auto Number - Design the custom Auto Number
+6. Option set & Global Option set - Picklist - Dropdown list - Global Option set = Country
+7. Two Options - Radio Button
+8. Look-up - Foreign key to other record
+9. Image
+10. File
+
+* **Customize or Create**
+1. Go to Solutions - select he solution you created 
+2. You can the no. of tables shows there.
+3. Select any 1 table - Account
+4. Then go to columns & add new column
+5. Go to app - Go to that table - Account - Go any name coz all forms are same in all name.
+6. EG - I selected Datum Name - in that you'll get multiple forms - check particular form name - which is also account
+7. again go to solutions - Select that form & drag that column wherever you want.
