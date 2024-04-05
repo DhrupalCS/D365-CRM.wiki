@@ -264,7 +264,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * **Types**
 1. Main Grid
 2. Main Form
-3. Subgrid View
+3. Sub grid View
 4. Associated View
 
 * Go to Power Apps - Accounts - Edit Command Bar - After edit or add then save & Publish & to test go to app & refresh the app.
@@ -378,5 +378,102 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 
 * to add new things on forms, add component on that form. Use properties and all to set. & then you can drag attributes/columns into that.
 
-### Custom Entity and Option Sets
+### New Table
+* Add new table from powerapps - solutions - add
+* Add columns
+* add all columns to forms & can design by own to by using site map add tabs
+* Save & go to powerapps - apps - add table - existing & then publish.
+* go to app & hard refresh ctrl * F5. & add record.
 
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/dbb2896c-5f48-4426-b695-528ad7fbe704)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/1e73320b-8f94-4ad2-9f59-2eb4a92b9ae4)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/3bb6cf5d-0118-4b47-949f-0dc80b909a0b)
+
+## Relationships
+### Introduction to Relationships
+* Entities relationship define how records can be related to each other in the database.
+* Similar to database relationships but very easy to create.
+
+### Types of entity Relationships
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/b07bc439-6e26-4b23-b739-02b0b45fefd9)
+
+1. 1:N Relationship
+* An entity relationship where one entity record for the **primary entity** can be associated to many other **related entity** records because of a lookup field (Foreign Key) on the related entity.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/f6947b00-629a-4926-b909-21cd78fb5de2)
+
+* The classic example is account to contact relationship in common data service.
+* So account is the company that we store, the customer company and the contacts are the individuals who are related to that company. So when you create a relationship in common data service, it will create two controls.
+* One is the lookup attribute. If you know the database relationships, we have to create a foreign key in order to make this relationship happen. So that lookup attribute is nothing but primary key of account is stored in a contact table as a foreign key.
+* So another column gets added in the contact table, in fact, which represents the primary key of the account only. So that's how 1 to N relationship is established.
+* And also there is something called sub grid control, which is nothing but the UI control which will allow you to visualize the related records from the account perspective.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/1bc57818-95c5-4c47-8c5d-11bb956a3120)
+
+* So we have account table on the left hand side and contact table on the right hand side account table has got the account name, which is kind of generic. You understand it, and the account ID account ID is the primary key here in common data service, all the primary keys are stored in this way.
+* You can see the data type here. This is not an integer. This is like a hexadecimal number. So it's a 32 digit hexadecimal number. We call this GUID globally unique identifier. So that's how all the unique identifiers are stored in common data service.
+* So the account has got its own account primary keys when you create a new record. So this will be automatically inserted into the table.
+* And also we have a contact table, we have first name and we have parent account ID, So this parent account, we call it lookup in common data service.
+* A lookup is nothing but a foreign key, which points to the primary key of the account table. 
+* For example, in this one, if you say the first record, the John contact is related to Contoso because the foreign key here, this matches with the primary key here. So John is related to Contoso and also we have a mark. Contact is related to Stark Industries because now we have the IDs matching right And also the third one, the Stella is again related to Stark Industries because you can see the parent account ID here, which is matching the Stark Industries primary key. And the Mary is also related to Stark Industries. Okay, So when you create a one to many relationship system will insert a parent account column here so that you will be able to map it to the related record.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/20419598-5fd8-4901-9a77-a10aa3281b0d)
+
+* See here you have contacts sub grid. So sub grid is attached to the primary entity, which is account in this case. So the sub grid looks like this.
+
+### Creating a 1 to N Relationship
+* Go to the case study of that two expense table.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/a29515ae-0cdd-4bb1-ba7e-5451ccb89692)
+* **Lookup**
+* Created Lookup Attribute inside the expense item entity.
+* Go to Expense Request - Create new relationship as 1 to many and add expense item table as a lookup.
+* So this shows you a lookup attribute is created on expense item and a sub grid control can be added to expense request entity which will allow you to visualize all the related records.
+
+
+* **Sub Grid**
+* Go to expense request forms and from navigation add sub grid - check box tick & select appropriate & save.
+* Sub grid Added
+* Open expense Item Form - now you can see expense item into that add that column & Save all.
+* Open App - Hard Refresh - Add data in expense request - from Sub grid add expense item & save. Check in expense item table whether it got added or not.
+
+### Introduction to Relationship Behaviour
+* When an action is performed on the primary (Parent) record, what happens to its related records?
+* For example, if you take a, you know, expense request and expense item relationship, so when you delete expense request record, so what should happen to all its related expense item records? Those records should be deleted or you want to retain those records. So these are the configurations that you need to set similarly to delete.
+* We also have assign assignments change of owner, right? So when you assign an expense request record to your colleague. So what should happen to all its related expense item records?
+*Should those records be assigned to the same owner? Answers like this can be configured using relationship behavior.
+
+* **Types of Behaviors**
+1. **Referential Behavior (no cascading at all)** - default option. Referential means there is no cascading. Cascading is nothing. But whether the action is getting cascaded to related records or not. So there is no link between the primary entity to the secondary entity. So whatever you do on the primary entity, that action will not cascade to the related entities, right? So that is the safest option.
+2. **Parental behavior (cascading all)** - Parental is you can think like a tightly coupled 1 to N relationship. Every action that you perform on the parent record will cascade down to all the child or related records as well.
+3. **Custom Behavior** - that you can customize when you create a 1 to N relationship. Custom means you can choose the custom behavior like, you know, whether you want to cascade all the records or cascade only few records.
+
+* **Custom Behavior**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/01a04a17-01a1-4f04-a2db-e0ccc91c369a)
+
+1. Cascade Active - It is similar to parental because in the parental we have cascading, right? But the action will be performed only on active records. Not on the all the records because there could be inactive records. Also, when you delete an expense request, record only active expense item records will be deleted.
+2. Cascade All - Equivalent to your parental relationship.
+3. Cascade None - Equivalent to your Referential relationship.
+4. Remove Link - it will delete the parent record, plus it will also remove the lookup value in all its related records.
+5. Restrict - the restrict will prevent you from deleting the record when there are related records to it.
+* In our case, you cannot delete the request entity. You cannot delete the expense request unless you delete all its items first. So in that case you are going to keep restrict 
+6. Cascade User Owned - It will only cascade the records that are owned by the current user. If the records are owned by different user, those records will not be cascaded.
+*So these are all very advanced options. We rarely use these options.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d088442e-7185-4d38-a586-f2459bb23cef)
+
+* Sharing - Sharing is nothing but transferring your permissions on the record to the other user.
+* Reparent - Reparent is when the lookup value is changed in the related entity, then what should happen?
+
+### Relationship Behaviour Case Study Northwind Approach
+* Go to Case Study
+* we already created a 1 to N relationship.
+* Now we configure the behaviors for that relationship.
+* So the **requirement **says that the app should not allow you to delete expense requests if there are related expense item records.
+* Type - Referential. Delete - Restrict
+
+### Relationship Mapping
