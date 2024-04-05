@@ -504,3 +504,9 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/dfd1da89-0230-441d-8a45-6ea863e9bc93)
 
 ### Introduction to Hierarchy Relationship
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/677aef3a-afdb-4b17-92dc-93b913879c14)
+
+* For example, account to account relationship. Think about account and Sub account scenario, for example. Alphabet is related to Google, YouTube and other companies.
+* So how do you depict this relationship? - By creating one to many within the same entity.
+* When you have self relationship, for example, in common data service, there are some self relationships between accounts and there is also self relationship between cases. A case is nothing but a ticket, right, which comes under service module.
