@@ -477,3 +477,30 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * Type - Referential. Delete - Restrict
 
 ### Relationship Mapping
+
+* The relationship mapping allows a related entity record to auto populate data from primary record.
+* Mapping Fields can be a huge time saver.
+* EG - f you are frequently creating new contacts from an account record, we all know that account and contact are related. So from account to contact we have one to many relationship. So within that relationship we can use mapping. So when you are creating contact record from an account, you can auto populate some of the data from account.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/cfa85d3b-9a10-4d80-af89-9c8f8a55a409)
+
+* In above it's not mapped yet so when i click on new expense item, the field will be blank from item - like below.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/08e51e66-a253-40d1-bffd-d5799786e91b)
+
+* **Mapping**
+* Switch to classic - EMS - Entities - Expense Request - 1:N Relationships - Search - Primary - Expense Request - Related - Expense Item - New window opened - select mappings - New - Select same name from both side like - Check data type to be same - title - save 
+* Go to expense request solution & publish.
+* Now check add expense item
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/f29306b9-e13e-4a10-8fca-7986848a2258)
+
+* As shown in above says that when click to new expense item. Title is filled automatic.
+
+* **Rules**
+1.  attributes can be mapped between entities that have entity relationship.
+2.  mapping can only be done in one to many or many to one relationship. You cannot do mapping in many to many, and attributes can be mapped between entities that have entity relationship.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/dfd1da89-0230-441d-8a45-6ea863e9bc93)
+
+### Introduction to Hierarchy Relationship
