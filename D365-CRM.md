@@ -528,10 +528,69 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * **Creating a relationship - 1 to N**
 * i've 2 tables - Book & Author.
 * 1 author can write multiple books but 1 booo can be written by 1 athor only so at that time add loopup.
-* Add column in book name author and add loopup feild as author and add to forms
+* Add column in book name author and add lookup field as author and add to forms
+
+### Introduction to Views
+* Views define how a list of records for a specific entity is displayed in the application.
+* A view contains a grid with records listed under select column headings.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/7cb30e4f-6999-463d-8796-d0d87cd92edf)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/674f9185-0d8f-4de8-8daf-4e7336dba4f0)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/39b588f3-5c4b-4fed-b074-9b06c19ace04)
+
+* So system views are those views that are configured within the solution. And the personal views are those views that are configured by the users so they are not part of the solution.
+
+* For example, an employee can go ahead and can define his or her own filter criteria and define the view, and that is their personal view. System. Views are part of the solution and they are created by the administrators slash customizers.
+
+* **How to create view from existing**
+* Go to solution - select table - select app - select table - go to view - Expense request - Drag the column what you wanted.
+
+* **How to create new view**
+
+* New View - create - sort or add filters as needed.
+
+* **Non-public System Views**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/71fb2694-8531-4038-81a7-895582e07d34)
+
+* **Advanced Find**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/eb0fa286-9cdc-485c-af2a-bb139d07a2eb)
+
+* **Lookup View**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/e07314fc-1f3f-4487-ac2f-b7925c686569)
+
+* **Associated View*
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/0a05299e-26d5-40f6-ad96-c5ce3721dfac)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/4d481647-afce-4270-a7d2-72eb9630e9b5)
 
 
+* **Quick Find View**
+* For every entity you have to customize quick find view.
 
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/dcd2161c-be0c-449b-bb49-e62a3bcea148)
+
+* So with Quick find active view. You can configure search columns or find columns. Find columns for that entity.
+
+* **Personal View**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/af4c6cc5-0d3e-4503-acf8-35fbef75b4dc)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/e9bcd686-cc86-4dfb-90ef-d3670d85a2c2)
+
+### Advanced Field Types
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/5f469147-56bd-4c96-946c-b4537c1d59db)
+
+### Calculated Fields
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/46ce7e87-4851-46ef-94c8-1ed89fafac01)
+* While creating a column, there would be a option of calculated, select & set condition as you wanted.
 
 
 
