@@ -504,9 +504,28 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/dfd1da89-0230-441d-8a45-6ea863e9bc93)
 
 ### Introduction to Hierarchy Relationship
-
+* This lecture is part of one to many relationship within 1 to N. There could be self relationship. So self relationship is nothing but primary entity, secondary entity. Both are actually the same entity.
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/677aef3a-afdb-4b17-92dc-93b913879c14)
 
 * For example, account to account relationship. Think about account and Sub account scenario, for example. Alphabet is related to Google, YouTube and other companies.
 * So how do you depict this relationship? - By creating one to many within the same entity.
 * When you have self relationship, for example, in common data service, there are some self relationships between accounts and there is also self relationship between cases. A case is nothing but a ticket, right, which comes under service module.
+* Another example I could say is product. Okay, product to product is also a self relationship. So when there is a self relationship, you can visualize the hierarchy of it.
+* For example, you know, you just go to all accounts here. When you open this before the record label, you see these icons here, hierarchy icons. So click on one of the hierarchy here. And it will show you the relationship between the records.
+
+### Many to Many Relationships
+* Many to One - Many to one relationship is just 1 to n relationship viewed from other entity.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/7a5aea20-3280-466f-a0c5-d36117dc8c5e)
+
+* **Many to Many**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/56ccebbe-6310-4a7d-b952-792b05fb0ee9)
+
+* A student can attend more than one course, and a single course can be taken by more than one student. So in order to have this, we need to have sub grid controls on both entities. So there is no lookup concept here. So you have to go to student and add the subgrid control and you have to go to the course and add the subgrid control there also.
+* So in the UI it won't show you the junction table or intermediate table because that is just that abstraction. What we can see is the ability to create many to many relationship between the entities.
+
+* **Creating a Many to Many Relationship**
+
+
+
