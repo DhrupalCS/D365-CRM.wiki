@@ -525,7 +525,13 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * A student can attend more than one course, and a single course can be taken by more than one student. So in order to have this, we need to have sub grid controls on both entities. So there is no lookup concept here. So you have to go to student and add the subgrid control and you have to go to the course and add the subgrid control there also.
 * So in the UI it won't show you the junction table or intermediate table because that is just that abstraction. What we can see is the ability to create many to many relationship between the entities.
 
-* **Creating a Many to Many Relationship**
+* **Creating a relationship - 1 to N**
+* i've 2 tables - Book & Author.
+* 1 author can write multiple books but 1 booo can be written by 1 athor only so at that time add loopup.
+* Add column in book name author and add loopup feild as author and add to forms
+
+
+
 
 
 
