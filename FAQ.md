@@ -1,0 +1,1 @@
+1. You can find button or ribbon settings from apps - library - 3 dots library - app designer - select any form - edit command bar
