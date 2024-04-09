@@ -659,3 +659,15 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * Need to add that in expense request - open form of employee - add component - quick view and select the name which given in label for quick view.
 
 * An IFRAME cannot be added to a quick form.
+
+### Introduction to Business Rules
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/a8ce7589-48bc-46dc-b432-06e5d0bd3a47)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/90ad3618-f2e9-4b48-9dd1-9d3f55bd4900)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/1a6d011b-b1a4-4384-9e18-40905ee09a40)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/6c98dd76-3354-4476-8e88-a7942ed27df2)
+
+* Go to solution - contact - business rules - Add new -
