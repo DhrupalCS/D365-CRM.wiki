@@ -587,10 +587,75 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/5f469147-56bd-4c96-946c-b4537c1d59db)
 
-### Calculated Fields
+* **Calculated Fields**
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/46ce7e87-4851-46ef-94c8-1ed89fafac01)
 * While creating a column, there would be a option of calculated, select & set condition as you wanted.
 
+* **Formula Columns*
 
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/3f632637-72aa-422a-ad2f-6bd5e2acef82)
 
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/44d1c782-d4f6-4bc4-84fa-6b459fe43422)
+
+* Add new column - data type formula - Add formula as you wanted
+
+* **Rollup Fields**
+* These role of fields are used within one to many relationship.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/1ededa25-fb98-43e2-b354-7cba37e933dc)
+
+* Add new column as total amt in expense request table - datatype currency - select rollup and add into that expense item as a related entity.
+* Aggregation is sum of all expense item.
+* add that column into forms & Publish.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/0cc10cb8-0278-4791-b0c7-370a50fd3daa)
+
+* Check on app is the total amount showing or not as expense item is added. If not then there is a small icon before total amount - click that and recalculate. If this button is not working, the reason could be there should be currency lookup on the form so that you know you can select the currency here.
+* To change currency - in app - go to settings - personalise and change.
+* settings - advanced - system jobs - view - recurring system jobs - Calculate rollup fields for the aa_expenserequest entity - open this - actions - Modify Recurrence - this will - Modify the schedule for selected rollup calculation jobs.
+* its shown one hour so it'll automatics update every one hour.
+
+### Form Types
+
+* An entity can have more than one form.
+* By default, a custom entity comes with one main form.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/1dfc5281-b9bc-439b-80dc-0e511e588274)
+
+* **Main Form**
+* These forms provide the main user interface for interacting with entity data.
+* As said, entity can have more than one main form. 
+* Now the question is in which scenario you are going to create more than one form per each entity?
+* -- I can think of an example here. There are two departments and depending upon the department, you would like to show them different set of attributes or different form layouts. So this is possible by creating more than one form and restricting users only to display the selected form based on the security permissions. So that is completely possible.
+* And I can think of another scenario with respect to our project. For example, if you go to the case study now, every user can easily edit a status reason here, even employee can approve the record. Let us assume that the employee should not access few attributes, including status reason. Or maybe assume that there are other attributes also. So in that case I create two forms one for manager, the other one for employee.
+
+* We have one main form  - label that as manager - click save as copy and create new main form - 
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/810b736a-1953-42ef-9ecb-0450cb211a31)
+
+* For security roles, need to switch to classic - 
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/9e50ba3c-2b78-4d48-8056-52e306131ab7)
+
+* got to table - forms - enable security roles.
+
+* **Quick Create Form**
+* Basic Form optimised for creating records quickly.
+* Quick create forms are optimized for creating new records so that you can work on them very quickly.
+* Imagine you are creating a new record. Most of the times we don't fill all the attributes. We only fill mandatory fields or probably some more fields extra. So most of the times 90% of the fields we don't feel at all. So what we can do is we can create a quick view form with the minimalistic layout and we'll keep it at the application level on the top here so that you can quickly create those records.
+* Plus button on right corner -  where we can add for quick create.
+* to create new quick create, add new form but it would be disable -  to enable it - go to properties of that table - advanced options - check create quick box save .
+* Now you can create a form and add only required columns.Save & Publish.
+* Need to add table in app - go to that table form - right side add form.
+
+* **Quick View Form**
+* To display additional data for a record that is referenced by a lookup field in the form.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/258bc5cb-d028-448c-843f-a69eb9f2f031)
+
+* If you carefully see created by, it only shows up the user's name. Right? Because that is the primary attribute of the other record. So if you want to find out other information, for example, how do you know users email? How do you know users manager or how do you know users? Login ID Right. So all these details are available only within the record, right? By default lookup only shows you the primary attribute. So by using quick view form we can display more attributes of this user entity.
+* Add existing table user. Create quick view form in user. Drag drop the details you want like email or manager. Label name quick view.
+* Need to add that in expense request - open form of employee - add component - quick view and select the name which given in label for quick view.
+
+* An IFRAME cannot be added to a quick form.
