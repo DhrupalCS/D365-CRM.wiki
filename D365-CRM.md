@@ -810,4 +810,23 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/37fc851d-6b79-4ab3-94bd-04b4923014db)
 
+* **Owner Teams**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/bd47fd76-1d5f-4485-93e9-a06d2ea3cd8c)
+
+* A team is nothing but a collection of users. Either they can be from one business unit or they can be from different business units. And so there are different types of teams we'll discuss in a moment.
+
+* So so far we have just seen users owning the records, which means that there is an owner lookup on most of the records and you can see users there, but you can also assign the records to teams as well.
+ 
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/8b8de49c-ad32-479a-83b4-50080ba33d68)
+
+*  by default when a team is there most of the people assume it's a owner team only.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/12e9a047-e9e7-4c7a-a4f2-1d3d24cb44b9)
+
+* why having a team is important? = Because creating a team helps our easy sharing and also easy applying of security roles to a group of people. Because instead of assigning security role, let's say to ten users, what you can do is you can group all those ten users together and you can assign a role to that particular team instead of each individual. It is efficient to use teams and also sometimes it is very convenient and there are some other facts that you have to know.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/131c71ad-d47f-4cdb-bff5-eeb14d017efe)
+
+* Go to same settings & go to teams. (Settings can get accessed from 2 sides - 1. App & Admin power platform.)
 
