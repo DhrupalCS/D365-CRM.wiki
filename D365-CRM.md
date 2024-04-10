@@ -670,4 +670,27 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/6c98dd76-3354-4476-8e88-a7942ed27df2)
 
-* Go to solution - contact - business rules - Add new -
+* Go to solution - contact - business rules - Add new  - new window as below.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/48d0e168-dd40-4070-8808-910cf2c8b7a2)
+
+* So there is a box down below and that says that if and then condition. So this is just like an algorithm. So you just need to define the conditions and actions on the top and it will display the algorithm or a program here down below.
+* every business rule starts with a condition.
+* If a contact's marital status is single, then disable the an attribute called anniversary.
+* Click on condition - update properties - field = marital status - Value = single -apply.
+
+* Condition True/False actions to be taken.
+* Drag Lock Unlock at true side as below
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/0e8378e1-cfb9-49b0-9a75-273b4b46ecbc)
+
+* Lock anniversary field from properties as condition say that if marital status single =  yes then anniversary column should get disable.
+* Drag Lock Unlock at False side as below
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/8bcdd9f6-23c2-4f98-9af4-765232835f6b)
+* Unlock Anniversary field.
+* Change name of business rule - save & validate to check errors. & then Activate
+
+
+
+
