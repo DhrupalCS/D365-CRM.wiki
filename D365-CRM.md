@@ -857,3 +857,53 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/718796ce-91d6-45ff-9eb8-6c4c0577e134)
 
 * When we create a team & when we share something to team but wanted some person to get all access and to some only few that time we can use this.
+
+* **Field Security**
+* Applies at the field level. So far we discussed about security roles. For example, when you give read access in the security role, you are giving read access in all the attributes of the entity. So if you want to restrict some attributes because the data could be more sensitive, such as credit card information or personal information like Social Security number, what you can do is you can provide read access to the entity and you can restrict the access to specific fields based on field level security.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/ce813596-af54-4a0a-a670-f1f2d8cf2937)
+
+* There is something called **field security profile** that you need to create.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/0fdcdf73-5e47-4be8-9000-0c2104685eef)
+
+* So the system administrator always gets the access, regardless of field security is enabled or not. But if you want to control access to some group of people, you need to add those group of people into a record called Field Security Profile.
+
+* Log in as administrator - go to table - account - column like annual revenue open - more options - check enable field security
+* in column - new - other - field security profile - give name & save - add team or user to it and down side there's a field permission to give which is another way to give field security - first was to check enable field security.
+
+* **Introduction to Hierarchy Security- Manager**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/7599f7c1-2175-45ca-ad41-bf1690b1711c)
+
+* But it is very easy to understand and this can be used in conjunction with all other existing security models such as the security roles and sharing.
+* But as I said, this is very advanced and we can use it only in few cases where you have complex security requirements and it also offers you the granular access to the records and it helps to bring maintenance costs down because the security works dynamically.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/9b2b04ab-48af-4765-98de-61faba5ebf37)
+
+* Manager Hierarchy is an hierarchy. I think you know what I'm talking about. If you open any user record, you see manager lookup there. So we have a self relationship between user to user entity. So it's like one user reporting to the other user. So we have a lookup called manager. So the manager hierarchy leverages that hierarchy.
+
+* **Manager Hierarchy**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/7f72fe71-1139-4ebf-9ec0-dfab87f55d13)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d4a99e1f-6300-4031-9185-2b82994fb743)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/9ccd00fc-2f18-422b-b7c8-64a0b9e937f1)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/bb496c9c-26cb-48f6-baf4-19bba7bd03b5)
+
+* So this is very important, guys. So what is the meaning of that? = The manager will automatically get the privileges of all subordinate records.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/a42cfa1c-a41b-407e-9e6b-373b2dfb2c0a)
+
+* Only both VP are immediate subordinates others are non-immediate subordinates for CEO.
+* go to settings - same as always - go to hierarchical - check enable & save.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/a6380be0-ff73-4ce4-9cf8-9ae98992e5d0)
+
+
+* In above, rick smith is reporting to satish reddy. When manager hierarchy is enabled, it will consider this attribute.
+* This attribute is very important.
+
+Now here, let us assume that i don't have admin privilege. (I means Satish) I'm just normal manager. Now whatever records owned by Rick Smith, whether they are like accounts, contacts, any entities, including custom entities, i also have access to all Rick Smith records because Rick Smith is just reporting to me and I'm entitled to access Rick Smith record. Let us say that some other person is reporting to Rick Smith, then I can only have read only access on Rick Smith's subordinates.
