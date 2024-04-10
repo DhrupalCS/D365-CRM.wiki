@@ -690,7 +690,124 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/8bcdd9f6-23c2-4f98-9af4-765232835f6b)
 * Unlock Anniversary field.
 * Change name of business rule - save & validate to check errors. & then Activate
+* When i select married it gets enable and i add some anniversary date - and sudden i change to single then it gets disable but that date still shows.
+* For that add one more action before locking - set field value - anniversary - clear.
 
+### Scope of Business Rules
 
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/604eebb1-0157-44e6-b408-02f8884b52a2)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/5b78876d-9fa8-45b2-aece-4a3b753ae792)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/f51a59e3-5c7d-4853-83ee-559b189e586e)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/bbcea63a-240d-4f6d-aae0-6cf776c47b2a)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/dbe9f5b7-255b-4a2d-a429-6691d5014635)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/5278dab4-41f1-4983-af12-d5a6d7d1b8b3)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/f3abb795-a659-483f-bdda-051ef5f725da)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d81710de-4924-4d0e-bfd2-269781a47fbc)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/2beff601-191b-49ee-8302-a4999b250816)
+
+### Security
+* **Security Model**
+* CDS is designed by keeping such concerns in mind, especially the data security.
+
+* **Main features of security model**
+1. Users can access only that data, which is appropriate for their job role. = They should not access anything more than what is required. Anything less than what is required to configure it. We have so many features inside common data service.
+2. Different roles introduced and data access is given based on these roles. = So you can create any number of these security roles and you can restrict access to the data. Here, data means the entities, right? So you can restrict access to the entities based on those roles. For example, you can design security in such a way that only managers can delete account record. Any user role can create the record, but only manager can delete the record. So these kind of rules are possible with the security role concept.
+3. Users can share data with others without giving ownership. = also we have something called sharing access. Even users can share their data with their colleagues without giving the ownership of the records.
+4. User management is done at Office 365 (Microsoft 365) level with help of Azure Active Directory. = So user management is done at Office 365 level. And in the background you have the support of Azure Active Directory. Active Directory is the place where authentication happens. For example, if you log into CRM directly, those credentials will be verified in the Azure Active Directory. So you can add the users and remove the users and you can do like, you know, forget password. All such stuff can be done at Office 365 slash Microsoft 365 software and in the background it uses Azure Active Directory since our application is cloud based application. So all the authentication happens via this way.
+
+* **Adding a User**
+* https://admin.microsoft.com/
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/44294a66-e342-47eb-904b-ece95cabdb8f)
+
+* Here you see all Microsoft SaaS products. SaaS means software as a service products, all these applications.
+
+* **Users and Ownership**
+
+* **Business Units**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d704d409-7feb-46fa-8c14-964159f2c373)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/e647ad40-4911-48dc-8942-a1fadeb4ef1c)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/6286d054-1cba-4b26-a4d9-db906ffd297d)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d315c5de-7eea-4e77-8545-90f18584dce6)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/3115e452-af90-43b9-9c1d-8edb3e9d05de)
+
+* For Business Unit - Go to app - settings - Advanced - 
+
+* For Business Unit - Go to Admin Power - https://admin.powerplatform.com/ - select environment - settings - users & Permissions - Business uniit - create new one as u wanted - US - CA.
+* Go back and select user.You've create  2 users - Select any one and left down side - you can change business unit. 
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/ebcb899f-88f0-4295-b451-81018e0f5954)
+
+* So it is always through the user because users can own the records. So when the users create record, they are the owner of the record, or someone else can assign the records to the user. Then the user becomes the owner of the record.
+
+* **Introduction to Security Roles**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d639c5c0-b7bf-4d27-8c03-1152bdcc963e)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/80b1cf25-cd36-4f4d-9c1c-43de0412ce5b)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/40a15d94-4d7d-4b1d-b675-68a336b0b278)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/c255ea51-743f-4fa8-a96d-8ffd9b064994)
+
+* And there are task based privileges, for example, whether you can print the code or whether you can email the customer or whether you can assign a security role.
+
+* For security roles - go to app - settings - advanced - security from top - or you can go to admin power platform - settings - security roles
+* For example, I want to create a new security role called sales Manager. So look for a role that is closer to sales manager here and you can copy that one. This is a good idea to copy the existing role before you customize because you are not disturbing the original rules of the product. So if something goes wrong so you still have something to refer to, right? So I'm going to copy this sales manager. And it is asking the new name. 
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/35f183e5-be47-44e6-bae5-c83efbf5e2c6)
+
+* And if you scroll down and you see something called miscellaneous privileges, these are the task based privileges.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/2495ac9e-987b-40c1-a556-2ab2a9df4240)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/5811ae1e-a50a-4f2a-9afd-4d2c4afd4e47)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/bf133cb1-d64b-4ae2-a925-ecc2fb4d746b)
+
+* we have something called access levels down below. You see there are different access levels like non-selected, user level access, business unit level access, parent child business unit level access and organization access. So it is not simply yes or no here.
+
+* **Deep Dive into Security Roles**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/aafd6dff-afe3-48cc-81d1-5cb48bbcccd9)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/c5e89679-d063-47b3-95c2-cd1eba7ddbe7)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/26466b5c-f572-4a9c-ac2e-4f01bfd925de)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/1d84f690-7b63-46ec-ac5e-c68f5ec1193d)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/dd0844aa-2de1-420a-847c-b3683b83238a)
+
+* **Demo on Security in Dynamics 365**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/82d126fc-2c62-4782-b00a-a74a8f615f31)
+
+* **Sharing feature in Dynamics 365**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/27cd1df2-5567-4a10-a506-9294b63983b7)
+
+* So if anybody is going on vacation, you can tag another user. So you can provide all the security that you have on that particular record to the other users so that other user will work on that record. Once you come back from vacation, you can unshare the records so that the target user will not have any privileges on those records. And the advantage of this sharing is it is very dynamic, which means that any end user can decide whether the record has to be shared or not. So it is not system administrator, it is the job of end user and they decide if they have to share or not.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/63879e63-41f9-48fa-8036-1480754e70cc)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/a9d50d49-6506-4272-a948-f99065352336)
+
+* Like i've accounts entity and i've few records in accounts & wanted to share 1 particular account so i'll select contoso = name of account - dot right click and share.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/37fc851d-6b79-4ab3-94bd-04b4923014db)
 
 
