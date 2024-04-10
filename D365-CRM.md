@@ -247,6 +247,8 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * So before you create a custom solution, we use an entity called Publisher.
 
 * **Publisher**
+* 
+
 1. A publisher is nothing but the profile of the company owning the solution.
 * So, for example, let's say in this one for our case study, Northwind is going to build the solution, right? You know, for themselves. So here Northwind profile is publisher. Okay, so profile of the company is nothing but like the company name, the company address and other contact details and event description.
 2. Each solution requires a solution publisher. Otherwise you cannot create a solution.
@@ -907,3 +909,41 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * This attribute is very important.
 
 Now here, let us assume that i don't have admin privilege. (I means Satish) I'm just normal manager. Now whatever records owned by Rick Smith, whether they are like accounts, contacts, any entities, including custom entities, i also have access to all Rick Smith records because Rick Smith is just reporting to me and I'm entitled to access Rick Smith record. Let us say that some other person is reporting to Rick Smith, then I can only have read only access on Rick Smith's subordinates.
+
+* So immediate all the privileges except delete non-immediate only read access.
+
+* **Hierarchy Security- Position**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/95902701-780f-4cea-a8db-cb6918e99f00)
+
+* So positions are similar to groups. Position is nothing but group of people. For example, in the first position you can have managers as one position and associates as another position. And here associates are reporting to managers. And also in a similar way, managers can report to senior executives. Here we create positions and we assign users to those positions.
+
+* go to secutity - check position from hierarchical - configure - add new directors, 2. managers & parent is director, 3. Assocates & parent is Mangers.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d45fff13-bc11-4165-9e22-70e6f7623603)
+* Go to any position and add users as director or manager and so on.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/ad5a7567-326a-4e26-acfe-769a010b2952)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/5108b424-a5f2-49ea-90ba-825231850dab)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/83a41bf2-9c47-44c0-a08c-72fdc81c8928)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/06b1c0d7-ab55-40cd-9e8a-235b3f5d2ec5)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/c7c4639c-807c-4fed-bfc2-dedee2dca4b6)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/bc698b59-7c36-4f10-8d8f-4531d18b7e9f)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/094ae926-4f8c-4ae3-9c29-3388767261b6)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/0c884cb1-f209-4fe1-90db-c5f047e2fb2d)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/853af110-be85-43e4-a89f-69f6c5350dc7)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/3f6b48ff-7ef7-43ec-96ac-a3a31b121cd0)
+
+### Power BI
+
+* Power BI is a business analytics service from microsoft.
+* Power BI provides rich interactive dashboards, reports, etc.
