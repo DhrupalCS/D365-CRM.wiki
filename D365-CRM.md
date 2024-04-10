@@ -830,3 +830,30 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 
 * Go to same settings & go to teams. (Settings can get accessed from 2 sides - 1. App & Admin power platform.)
 
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/ddb2e246-c4fd-4394-a37c-2d1323890343)
+
+* Difference between Owner & Access teams
+
+* **Access Teams**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/87b73715-da49-4291-b47f-705eb3fa5d97)
+
+* So for example, if anybody else opens this record, so they don't know that this record is shared with some other person. So that is another problem. Unless you have to again go back and again open it share and then you see that this record has been shared with some user, so which is not good. So that is the reason we have access teams.
+
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/a1edb2c1-a02c-4366-bf48-8131d847914f)
+
+* Go to any table like account - settings - more settings - collabaration - check auto create access teams.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/45f40083-2bdd-4d4c-afe7-024753ba5142)
+
+* Go back to security - access teams - create new - entity -  account - 
+
+* Append and Append To also which are useful when you are changing the lookups
+* Create 2 access teams - 1. read only 2. all except delete.
+* Go to accounts forms - main - add new component of 2 tab - add subgrid - dont check auto - select users - default view - associated record team members. So this is very specialized view designed for access teams only.
+* Double click on grid - team template
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/718796ce-91d6-45ff-9eb8-6c4c0577e134)
+
+* When we create a team & when we share something to team but wanted some person to get all access and to some only few that time we can use this.
