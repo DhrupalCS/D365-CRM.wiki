@@ -947,3 +947,77 @@ Now here, let us assume that i don't have admin privilege. (I means Satish) I'm 
 
 * Power BI is a business analytics service from microsoft.
 * Power BI provides rich interactive dashboards, reports, etc.
+
+* Go to admin.microsoft.com - left side under billing - purchase services - bottom side = Power BI
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/2156bef4-0daa-472d-a9ef-03982e83f706)
+
+* Power BI Pro - Details - free Trial- Try Now - wait a min or 2.
+* So we got the power by trial, and now we need to enable power by for the admin user.
+* So go to admin center again and users go to active users.
+* And make sure the admin(Main User) open that user and go to licenses and apps.
+* So Power bi Pro is not checked, so check this. And save changes.
+* Go to Power BI
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/73c0d4ae-9ad0-4cc5-ad7c-9618388b1346)
+
+*  we download another software called Power BI Desktop so that we can edit the reports and dashboards.
+* To download that, you go to Google and type Power BI desktop. You can see there is a download free. You can click on this. And it will open a Microsoft store on your Windows machine. So click on Microsoft Store. Launch
+* Power BI Desktop is a software where you can build the reports and all. And the first thing is to build the reports. You need data, right? So you can get data from different sources when you click on this data.
+* Power BI App from microsoft - get data - dynamics 365 Online click - So this is the starting point where we connect to Dynamics 365 Web service.
+* So here there is something called Web API URL. So Dynamics 365 has got API. In fact, the two types of APIs. One is Soap API and the other one is Rest API or Web API. So it is asking the Web API URL.
+* So all we have to do is we have to copy paste the web API URL here and then it will connect to our common data service. So where do you get this web API URL?
+* You can get it from the UI itself, so you can go to our application. So you open the expense app & Advanced settings - Customisations - developer resources -  there is something called a web API URL. So copy this web API URL and you can paste here & connect.
+* Asking for authentication - Organizational Account - connect
+* It'll show all entity so select accounts.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/362f5a4d-b157-4ec7-a445-492c73c5e041)
+
+* Select map from visulization.  just added this and now I want account locations on the map.
+* So for that I have account entity here and account entity attributes. So I have address attributes and in common data service we also have something called latitude and longitude. Those attributes are already there in the database, but they are not visible on the UI. But anyway, you can still use those, you know, attributes. You have to drag and drop those attributes into these.
+
+* These are the fields that are required by the map. For example, it is asking location, legend, latitude, longitude, size tooltips, right? So these are all the options that we have to fill from these attributes. All you have to do is drag and drop the appropriate attributes into these panel. First, let me search address one latitude. Right. So I'll search this here. Address one latitude. Yes. So drag and drop into the. Latitude. And in a similar way, you can do that longitude as well.
+
+* Legend is nothing but the name of that. Right. So what do you want to show there? I want to show account name.
+* Save & Publish
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/09b4dcc8-c313-4dab-bd07-31f72a2f757d)
+
+* So once it is published, you can click on this link and which will open up online Power BI and here you'll be able to manage a few options. You can go to workspaces.
+* Yeah, you can see under datasets there is a map and under the reports there is something called map.
+* We successfully created a report. So there is another step that you have to do. There is something called pin, a live page.
+* So click on this and you have to add this to a dashboard, otherwise it will not work. So now I'm adding report to a dashboard. Give name to dashboard - pin Live.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/02baa1a4-b4f1-4708-b2ae-b8735e6130b8)
+
+* If this occurs - Go to file ----> Option and settings ----> Options ----> Global(Security)- Enable Map and filled map visuals.
+
+* **Creating a Power BI Dashboard**
+* Now we'll see how to integrate Power BI report inside the Dynamics 365/ Power apps.
+* go to settings from app - advanced - administration - system settings - reporting - Set whether users can embed Power BI visuals - YES
+* That's it. Now, you will be able to embed those Power BI visualizations inside Dynamics 365.
+* Click on expense app - Sales Hub - go to dashboard - new - Power BI dashboard
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/5af9883b-0391-4af9-b584-ebf38a8ad3b4)
+
+### Reporting
+* **Create & Configure Charts**
+* These charts can be created within the application. So before creating the charts, I would like to mention few important points here so we can either build these charts and dashboards either in Dynamics 365 or we can also use power. BI Power BI is another Microsoft product which is very famous for designing the reports, and you can leverage that and you can use Dynamics 365, or you can use a common data service data to build reports in Power BI and later you can integrate Power BI reports with our application.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/26cd568b-e16a-4e58-8afd-44c6569854f3)
+
+* Data means it's entity data like contacts, accounts, reimbursement requests.
+*  these charts are integrated with view because earlier we discussed about views and I said a view is nothing but a query to the database, right?
+* So you're going to use those views which are nothing but queries and you're going to build charts on top of those views.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/dba41baf-9e2c-4368-9ea2-f87d9de4212a)
+
+* Either a system administrator can create the charts in the sense that, you know, you can build as part of the solution or even an individual user can also create the chart depending upon the privileges the user has got.
+* This is similar to your views. For example, we have personal views and we have system views, right? In a similar way, we have system charts which are created within the solution and also personal charts which are created by business user.
+* And those personal charts are only personal to the user, whereas system charts are available across the application and system charts can only be created by either administrator or system customizer role.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d0bf9ca7-1126-4e41-8f85-0174dbdc34bd)
+
+* **Create Chart**
+
+* Open Solution - expense request table - charts - new - Select the view - (|=Y axis, _ X axis) - legend entrires = Y axis & Horizantal = X axis
