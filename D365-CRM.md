@@ -1001,6 +1001,7 @@ Now here, let us assume that i don't have admin privilege. (I means Satish) I'm 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/5af9883b-0391-4af9-b584-ebf38a8ad3b4)
 
 ### Reporting
+* Tag & Doughnut are not supported.
 * **Create & Configure Charts**
 * These charts can be created within the application. So before creating the charts, I would like to mention few important points here so we can either build these charts and dashboards either in Dynamics 365 or we can also use power. BI Power BI is another Microsoft product which is very famous for designing the reports, and you can leverage that and you can use Dynamics 365, or you can use a common data service data to build reports in Power BI and later you can integrate Power BI reports with our application.
 
@@ -1096,6 +1097,35 @@ Now here, let us assume that i don't have admin privilege. (I means Satish) I'm 
 
 
 * **Creating an Interactive Dashboards**
-Go to solutins -  app -  account - inside dashboards
+Go to solutions -  app -  account - inside dashboards
 
 ### Introduction to Processes
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/c916e2c7-71af-400b-8833-8e3c42a788b8)
+
+* So here workflows is the most important thing. And apart from these three, we also have something called power automate, which is another product of Microsoft.
+* So we have a very good integration with power automate so we can leverage all the power, automate flows to automate the business logic here or to define the business processes.
+
+* **Workflows**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/1a774c1b-faaa-4f93-9b27-a4fd0cf786aa)
+
+* A workflow is kind of a background process which does not have any user interface. Usually it is triggered on some event on the record.
+* For example, on create of record, on update of any field or on delete of the record, right? So these are all the events. Typically the workflows contain an event, and after the event it will trigger some series of steps and rules.
+* So this is what workflow does, and we use workflows to automate the business processes instead of doing manually. We just automate it in the background.
+* Used when automation doesn't require any user interaction. = Workflows doesn't need any user interaction
+* Each workflow process is associated with a single entity. So this is called the trigger entity.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/9f68653f-17c5-4928-8a38-99e7d8f0ac57)
+
+* For example, let's say you want to send out an email to the customer when a contact is created in the system. Here, the trigger entity is contact. So you have to register a workflow on the contact and you have to send out an email.
+* So workflows can be initiated in two ways. One is **manually**, the other one is **automatically**.
+* So the manual initiation is when you decide to run the workflow, you can decide and automatically means based on the events, as I said earlier. 
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/92e11879-d37f-4bdd-a6c1-c77549f97195)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/a6fb0832-7ff6-4a34-a209-cde7682baf57)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/01d5c894-922d-4e79-bbbd-8a9ffc899890)
+
+* And when you are designing any workflow. So you have to consider few things, such as when do you want to start them, you want to trigger it manually or you want to trigger it based on some event like let's say on create of record, on update of record, on delete of record. There are also other advanced events and also you can run the workflow either in real time or in background.
