@@ -1021,3 +1021,81 @@ Now here, let us assume that i don't have admin privilege. (I means Satish) I'm 
 * **Create Chart**
 
 * Open Solution - expense request table - charts - new - Select the view - (|=Y axis, _ X axis) - legend entrires = Y axis & Horizantal = X axis
+* Save & Close. Publish. Check in app.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/6f5ce85f-77b1-40f5-8cb2-215a23c65caa)
+
+* So this is like looking at the chart. Without dashboard, we have something called dashboards. We have again, different types of dashboards. So we can also, you know, keep these charts on the dashboard and we can give access to the users, to the dashboard. In fact, that is the most popular way of doing it.
+
+* **Classic Dashboards**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/e29c84ac-7a8c-4f55-87c2-dce18cdd308c)
+
+* **Dashboards in CDs**
+1. Global Dashboards (At the solution level) (Aka Classic Dashboards) = So if you created the solution level, you can add charts from any entity into that. So it can hold charts from different entities.
+2. Entity Dashboards (Interactive Dashboards) = Are specific to particular entities. which are at the entity level. For example, these dashboards can only show you the charts related to those entities only.
+
+1. * Global Dashboards = go to solution -  select expense app - add new dashboard - 2 column - Insert chart as required.
+* Increase - decrease height width from top right 3 dots.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/bc522c28-2b5f-42c1-8816-2668a24053c4)
+ 
+* iFrame is nothing but external web page you can show here.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/6739b1fb-a2b8-4d65-acba-0b548a5b3ba5)
+
+* Web resource is a custom HTML page that you can host Inside Dynamics 365.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/5fab75ef-e03b-44b2-9e45-7518afae8cd7)
+
+* So this is the relationship assistant. There is a control called relationship assistant.
+
+* The next question is how do you insert into your app? = Go to power apps - app - expense app - edit - switch to classic - click on dashboard - uncheck all & select only expense which we want & save.
+* And the next thing is we need to display this dashboard inside our sitemap. Go to sitemap - add subarea and add dashboard - Default Dashboard - Expense which i just created. Publish save  -  Publish all customizations.
+
+* **Interactive Dashboards**
+
+* 2 Types
+1. Single Stream
+2. Multi Stream
+* Stream is nothing but a view. You know what is a view in common data service, which is nothing but a query to the database.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/69b8345a-00d5-49a7-bc48-54bc0bc0952e)
+
+* Multi stream is because down below here you see there are four streams. One is called active cases, my resolved cases, my draft emails and my activities. So each stream is kind of a view. And why are these called streams?
+
+* Because like views, these streams are constantly updated. So this is like a live data and on the top you see something called filters.
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/b5bc02a0-28f7-4c3a-818e-bff963822bb6)
+* These are called visual filters and these are typically charts that we can create and insert on the top.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/06d17510-66fa-4138-83f8-a338b21b57cf)
+
+* So on the top you see the filters, the chart filters on the bottom, you see the streams. So this is one type of dashboard called a standard dashboard.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/2d9bcf3e-5905-4ed4-916b-fc60a965fa09)
+
+* And there is another type called tile Dashboard. Also in the tile dashboard you see the tiles instead of streams. So that is the difference between standard one and the tiles one.
+* So here a tile is nothing, but it's like a count of records, which shows some label and it will show you count of records in that view. And in case of standard, as you see, you don't see any tiles here. You only see streams down below.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/e14fac8e-7735-4ea0-ad34-10548512c8b4)
+
+* Apart from this, there is something called single stream dashboard. In the single stream dashboard, you can easily observe single stream because on the left hand sidethere is only one stream and you cannot add more than one stream.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/973db93a-3472-47bf-a891-41bef8756a13)
+
+* Here and here the stream is active cases. Cases are nothing but like a tickets in the customer service module. And on the right hand side you see a collection of charts and tiles also. So this is about single stream dashboards.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/8a9129ca-05c7-483d-9993-94fdfc6a7d32)
+
+* If you select 2 tab - it'll open 2 tab
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/e33ef8cf-7c00-4b75-8172-ab2fa0b38c67)
+
+* If from this 2 tab then 4 tab will made. Save publish
+* Play app - go to accounts in app - Top right 3 dots - open dashboards
+
+
+* **Creating an Interactive Dashboards**
+Go to solutins -  app -  account - inside dashboards
+
+### Introduction to Processes
