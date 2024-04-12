@@ -1207,3 +1207,42 @@ Steps are the individual units of business logic within a workflow. Each step re
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/60c09889-f0a0-4fb7-9f92-894491734574)
 
 * Account create is already set up here because I have selected account as an entity and starts when when record is created. Scroll down here. You can create a task. Task is kind of another entity. So you can just click on create record and what type of record?
+* Select task from drop down & Set properties - set according to your requirements like due date and all - Write subject & description.
+* Due date - coz there is business requirement regarding that after 3 days is a due date so set using form assistant - add - okay - save & close.
+* Save & activate - Publish & play app - add 1 record in account - check if there's anythng on timeline if not kepep refreshing it. then it will show your task.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/4dbaeab5-4a18-440f-a5cb-e2736ee9c3dc)
+
+* Open that record & check & mark complete
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/bccd335b-a526-4625-bdd8-373d0e7877cc)
+
+* And remember, there is a little bit delay here because of background process, because that is extremely important when you are designing your workflows.
+
+* **Deep Dive into Workflows**
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/865069e3-e901-4e61-a7df-74e18e45ddbb)
+
+* We can change from background to Real time & Activate and try adding record in account.
+* And save this and observe this change here inside the timeline. You should see task immediately. So it is loading. Now you see the task, right? So when it is real time, the system makes sure the workflow is completely executed before the control comes back to you. 
+* So in the previous scenario, when we had a workflow as a background workflow, so that was kind of an asynchronous workflow and that time you had to wait for some time. And because the workflow is initiated, but the main process will not wait for it to complete. 
+* So your form will be quickly reloaded. So that is the reason you don't see any task here, because the task execution takes its own time and it is completed in the background. So this is the difference between background workflow and real time workflow. 
+* Guys always remember one thing background workflow is taken care by a different process, so that is the reason it is late. So you have to keep refreshing to see the results. So whereas the real time workflow, all the workflow actions are executed within the event itself, so that when account is reloaded you see the result of the workflow also.
+
+
+* And there are other options here. One is on demand process. So what exactly is on demand? On demand is nothing. But earlier we discussed that workflow can be executed on this event or you can trigger it manually also. So that is called on demand.
+* And remember, this is again a background workflow. How do you trigger this? So that is very easy, guys.
+* All you have to do is open one of the record like account and go to flow where 3 dots right top (...)) within the flow. Here you see under run workflow. So this is the classic workflow(Test) that we created and these are create flow and see your flows. This is the Microsoft Flow or Microsoft Power automate.
+
+![Screenshot (1)](https://github.com/DhrupalCS/D365-CRM/assets/138115821/079ab13c-a2f6-48a0-b729-3b244da55008)
+
+* So don't worry about these options. For now. Come back to this one so you can trigger this manually. So this is how you can trigger it manually. Click on okay, now the workflow will run and it will create the task. So can you see the activity immediately? It will take some time. So right now, it is not created because the process is just triggered and it is not completed yet. So you have to wait for some time and click on refresh timeline. Now it got created, so you see another one. Now we created manually and it is not triggered based on the event.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/6c08054b-77d4-4cd0-81dd-99632bd95b7e) 
+
+* So the first one got triggered based on the event when account is created, whereas the latest task is created manually and it is decided by the user when he or she wants to run the workflow. So that is the reason it is called on demand workflow.
+* And also another thing is you can also see the workflow logs.
+
+* Let's say if something goes bad with the workflow, if you want to troubleshoot the workflow, you can do that from settings. So you go to Gear Icon here, click on Advanced Settings and there is something called system jobs. I guess we already discussed about system jobs. And there you also find all the logs of workflows as well. So go to system jobs here. And you can see there is one account workflow run here and there is another account workflow run. So when you open this, you can see the errors, but here there is no error because it ran successfully. So you can also see the timestamp of it when it has run. So this is also very important to know because when you are troubleshooting, this is extremely useful.
+
+
+* **Email Notifications (Workflow)**
