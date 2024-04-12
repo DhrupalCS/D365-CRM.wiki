@@ -8,7 +8,7 @@
 * **It includes:**
 
 1. Microsoft Dynamics 365 For **Sales** to help companies improve Sales.
-2. Microsoft Dynamics 365 For **Customer Service** to help companies improve their customer support & experience.'
+2. Microsoft Dynamics 365 For **Customer Service** to help companies improve their customer support & experience.
 3. Microsoft Dynamics 365 For **Project Service Automation** for managing end to end projects and
 4. Microsoft Dynamics 365 For **Field Service** to manage Mobile workforce of the companies.
 
@@ -1129,3 +1129,55 @@ Go to solutions -  app -  account - inside dashboards
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/01d5c894-922d-4e79-bbbd-8a9ffc899890)
 
 * And when you are designing any workflow. So you have to consider few things, such as when do you want to start them, you want to trigger it manually or you want to trigger it based on some event like let's say on create of record, on update of record, on delete of record. There are also other advanced events and also you can run the workflow either in real time or in background.
+
+*  **Creation of Process from new UI**
+
+* With the latest update of Microsoft, users now have the capability to create workflows directly from the new user interface.
+
+1. Click on the "New" button at the top of the interface.
+
+2. Choose the option labelled "Automation" from the dropdown.
+
+3. Within the Automation section, choose the "Process" option.
+
+4. After selecting "Process," you see three options i.e. Action, Business process flow, Workflow.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/67c6200a-4405-4c74-96e8-471990a9163b)
+
+* **Action**: These are like special instructions or tasks you can create in Power Apps. Instead of following the usual steps of creating, updating, or deleting data separately, you can create a single, custom action. For example, instead of saying "create a record, then update it, and then assign it," you can create a custom action like "Escalate". The flexibility of custom actions allows easy modifications to the process without altering the underlying code.
+
+* **Business Process Flow**: Business process flows are like a roadmap for getting things done in a structured way. They help you break down work into stages and steps. Each stage is like a big task, and inside it, there are steps or things you need to do. It's like a simple guide to follow, making sure you don't miss anything.
+
+
+
+* **Workflow**: Workflows are a way to automate business processes without needing direct user involvement. They're like behind-the-scenes helpers that perform tasks automatically. When you're designing workflows, you can organize the logic into stages and steps.
+Stages make the workflow logic easier to understand and explain, providing a structured view of the process.
+Steps are the individual units of business logic within a workflow. Each step represents a specific action or task that the workflow needs to perform.
+
+
+* **Steps to Create Workflow**
+
+1. Click on the "Workflow" option.
+2. Give your workflow a name.
+3. choose the specific table or entity for which you want to create the workflow.
+4. Enable Run workflow in the background.
+5. Choose the "Blank" to start creating your workflow from scratch.
+6. Click the "Create" button to initiate the creation of your workflow.
+7. You'll be navigated to the old UI, From here, please follow the instructions provided in the video.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/325e9f17-89b3-4f5f-b494-6b1c992ada97)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/c53b308a-29f6-44e6-aac2-f96cbc691622)
+
+* The classic workflows are only available to create from classic UI. So in the new UI, you don't see that here.
+* here are four categories of processes basically, but we only discussed that there are only three like actions, business process flow and workflows. We didn't discuss dialogues because these are getting deprecated, so there is no point of learning these dialogues.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d14d08d2-6349-43db-87bf-c68b191ca98b)
+
+* And this checkbox is also very important, guys. So the workflow runs in two modes. 
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/20bd170d-525a-4e67-98d4-30b417496e12)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/11337630-10d6-4de1-9913-02808c3c5be0)
+
+* So this opens up a workflow designer where you can choose the trigger option. So when you have to trigger the workflow. And the second one is what the workflow has to do. So you have to take all these decisions here. The first one is when do you want to run it? So we already decided that it has to run on the account, but when? So that you can choose in these events.
