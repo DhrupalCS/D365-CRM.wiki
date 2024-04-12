@@ -1181,3 +1181,29 @@ Steps are the individual units of business logic within a workflow. Each step re
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/11337630-10d6-4de1-9913-02808c3c5be0)
 
 * So this opens up a workflow designer where you can choose the trigger option. So when you have to trigger the workflow. And the second one is what the workflow has to do. So you have to take all these decisions here. The first one is when do you want to run it? So we already decided that it has to run on the account, but when? So that you can choose in these events.
+
+* So these events, for example, when a record here is since you selected account. So record is account here. So when account is created, when account status change, what is status change like active to inactive. So that is the status change. And there is also assigned assigned means change of owner. Let's say when you assign account to another person, then if you want to trigger the workflow, then you have to check this box and also record field change. Field change means you can select any field here. Let's say you want to trigger only on address change. Or maybe let's say you want to trigger only when the description changes, right? So all these attributes you can manually select it anyway. Finally we have delete event.
+
+* I'll just keep record is created. So I want to run this workflow when account is created and also the scope. **Scope **is also very important. Scope is related to security. If you recall this, we have four levels of security, user level, business unit level, parent child business unit level and organization level.
+
+* So when you choose user level. So which means that given the privileges, any user can create the workflows, guys. So it need not be the administrator who has to create the workflows. For example, if a business person is given the privileges to create workflows, even any business person can create the workflows. So in that case, when you choose user here, the workflow will get executed only for the owner of the workflow.
+* Where is the owner of the workflow that's here under the administration Tab.
+* If you are creating the workflow, you are the owner of the workflow. Since I'm the owner here and this workflow triggers only for me because scope is user level,
+* let's say if I want to trigger it to my colleagues as well, or only my business unit, let's say. So then you are going to choose business unit or for everyone in the organization. Then you have to choose organization.
+* Remember, guys, mostly, you know, we have to keep the scope as organization because typically the workflow creation is part of a solution management and it is derived by the business requirements. So only admins or developers have to create the workflows. Usually business users don't create any workflows and we give that privilege only to the administrators or developers, right? Which is part of the solution. So always keep it organization unless you want to run it only for one user.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/975b0039-c5c2-42b1-902f-0b67b3c33892)
+
+* And if you scroll down here, you see a few more options. So this is called workflow designer guys, so you can design a workflow in the UI itself. So if you click on Add step, we have some steps that you can trigger.
+* So these are like a simple logic statements very much similar to how you write a program. In the same way we have a logic statements like if condition else condition create record, update, record, delete record or status change, assign it.
+* So all these actions are there here and after the stop workflow, these are all the advanced things where you can write code and you can embed your custom logic here. But for up to stop workflow right from stage. So these are all the part of the default product. Every dynamics 365 or every common data service instance is going to have all these steps. And after these steps are related to your dynamics, 365 modules. So we are not discussing about these things.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d7861cb7-dfb7-46c1-b16e-55464063d5f0)
+
+* So I just have a scenario here. When an account is created, create a task for the owner of the record. So whoever creates the account, the task has to be created for that guy. And the task is kind of a reminder for him or her to begin the verification of that account.
+
+* Let's say they may manually verify whether the account is valid or not. So that offline process we have to automate. So here a task is another entity inside common data service. A task is similar to a task in your outlook or even on your phone. Also, you have tasks on the calendar, right? So which is similar to that, it's kind of a reminder. To user is going to create the account, then we have to automate this process. So here the trigger is account create. And the logic that we have to write is creating a task.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/60c09889-f0a0-4fb7-9f92-894491734574)
+
+* Account create is already set up here because I have selected account as an entity and starts when when record is created. Scroll down here. You can create a task. Task is kind of another entity. So you can just click on create record and what type of record?
