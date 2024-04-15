@@ -1246,3 +1246,40 @@ Steps are the individual units of business logic within a workflow. Each step re
 
 
 * **Email Notifications (Workflow)**
+* **1. Requirements** = Email to managers & employees based on status change. if the expense request is approved or rejected, then we have to send an email to the employee saying that your expense request is approved or rejected.
+* **2. Requirements** = At the time of creating the expense request, we can send an email to the manager saying that there is a pending expense request that you have to go and approve. That is kind of a notification.
+* So first I will make a simple workflow here, a notification email to the manager that the employee has created expense request and which is pending for approval so that I will do it.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/1c9023eb-9f06-4618-b767-06d03869fbde)
+
+* Create a workflow & switch to classic.
+* Name -  Email notification to manager When expense request is created.
+* Be descriptive here, guys, because your other developers or your colleagues can easily understand what this is.
+* Category - Workflow.
+* trigger entity = when you are going to trigger. Name of table or entity =  Expense request
+* So the entity is expense request and the event is create event
+* Check box run in background - And you can run this in the background because I think we are okay with a little bit delay there, which is an email anyway.
+* Now it will open workflow designer.
+* always keep the scope to the organization and starts when when record is created which is already selected.
+* Add a step.  Send email - there are two options here. One is you can use email templates which you can create before composing the emails, But for now I'll just create new message, click on set properties.
+* So the from address should always be some common address guys such as info at the rate your company `name.com or no reply at the rate some company name.com right things like that since we don't have such email address. So I'm going to send this from my email address so you can click on this lookup here and make sure you choose your user. 
+* So the 'To' :- to address here in the to obviously you cannot choose like 'From' because if you do like this these are the static values. So you have to pick the value dynamically. So you should pick it from the form assistant from right side which allows you to choose dynamic values depending upon the record. 'Lookup for' = Owning User. Down side =  Manager
+* Here we are working with the expense request. That entity you can see in this dropdown and you can also access other entities related to expense request. So these are all the entities that are related to the current record expense request. Anyway, I'm gonna choose expense request here and I should send this to, to address should be one of the users, right? So we don't have any manager field on the expense request, but how do you know the manager manager lookup is available on the users?
+* On the owner of the expense request. So what I will do is I will go to expense request here and I go to the owning user here, which is nothing but a related entity of our current record, which is expense request. Click on owning user. Now you see the properties of user entity. So now we have the manager here. 
+* Just observe, guys, you know how I'm navigating to the related record. First, in the first dropdown, you need to choose the owning user, which is the owner of the current record. Within that, you can access the attributes. I'm going to choose manager there and click add here. And click okay. So this is the dynamic value.
+* Subject - Pending Approval
+* Email Main Part - Hello (Dynamic Value - Name of a person of that record) - form assistant - owning user - manager - add. (yellow background indicate it's a dynamic value).
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/14f7063d-302d-4a77-b538-64042e3219d4)
+* Hello dynamic value, new. Expense request has been created by (Dynamic value) - form assistant - expense request, Owner - add - ok
+* Thanks, CRM Admin 
+* So this is how you can create a dynamic email, guys. And finally, you can save and Activate this & save & Close.
+* Go to app - Check owner in expense request which is me - Click & navigate - new window - Right down side written - Manager & blank column. So the manager is empty.
+* So from workflow, if you see while composing the email within the workflow, we accessed manager of owner of the expense request. If I create expense request with my username, so it will throw exception because there is no manager field here. 
+* So what I will do is for test, I will make someone else as manager to me.
+* Let's say Rick Smith is manager to me and save it. Oh, because, you know, I'm in the top business unit and Rick Smith is in the child business unit, so it is not possible. So what I will do is I will change the Rick Smith business unit. Discard the changes. First change the Rick Smith business unit here and you can reassign. So I'll make the route business unit here. Route business unit is Northwind CRM. And let us say that Rick is not reporting to me. I'm reporting to Rick. So I just clear this box. This is good. Save this record. Now I have to make Rick as my manager, I go to users here. Go to my user. And go to the manager here. Now you can make Rick manager. That's it.
+* Go to app - Create new record - Now we can test it, right? If you go back to the system jobs and you see the status of the log record. Yeah, now you can see. Record got created. And there is an email here. So in order to see the emails here, you need to, you know, edit the sitemap and add the activities here.
+* Go to app - edit app - site map - Add sub area - Activities - right side - General -  Entity - Activity - Save & publish. Once you publish it, make sure you reload this app.
+* Now you see all activities. In fact, activities can include task, fax, email. Right. What I will do is I will go to email here and go to all emails. And now you see there are outgoing emails here. So if you open one of the email. And you can see the email is sent to the Rick because Rick is my manager and it says that a new expense request has been created by it's my name here. It is using dynamic values and inserting those values inside the text.
+
+* This is how you create a emails by using a classic workflows. Remember, you can also send out emails by using Microsoft Flow or Microsoft Power Automate, which Microsoft is suggesting. So if you go here, it says that we recommend using Microsoft Flow instead of background workflows.
