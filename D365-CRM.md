@@ -1290,3 +1290,7 @@ Steps are the individual units of business logic within a workflow. Each step re
 * Requirement - A workflow that Populates Approval Date automatically when the record is approved by the manager.
 * What is the trigger point here is status update.
 * Create new workflow - Trigger option - start when - Records field change -  Status reason other wise can select when record status change.
+* Add Step - Check Condition - Click to configure - 
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/247cc054-68e9-441c-a104-904e26b60028)
+
+* Save & Close - select this row and click add step - Update Record - Set Properties - Click on approval date label - form assistant - Before - Expense request - Approval date - add ok - save - activate - check on app - add record & refresh it few times as it runs on background so take few seconds to update.
