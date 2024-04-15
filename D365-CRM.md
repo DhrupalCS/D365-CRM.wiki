@@ -1283,3 +1283,10 @@ Steps are the individual units of business logic within a workflow. Each step re
 * Now you see all activities. In fact, activities can include task, fax, email. Right. What I will do is I will go to email here and go to all emails. And now you see there are outgoing emails here. So if you open one of the email. And you can see the email is sent to the Rick because Rick is my manager and it says that a new expense request has been created by it's my name here. It is using dynamic values and inserting those values inside the text.
 
 * This is how you create a emails by using a classic workflows. Remember, you can also send out emails by using Microsoft Flow or Microsoft Power Automate, which Microsoft is suggesting. So if you go here, it says that we recommend using Microsoft Flow instead of background workflows.
+
+* **Auto populate Workflow**
+
+* And if you go to the entities and fields on the expense request entity, there is an attribute called approval date. Approval date is nothing but the date on which the record got approved. So we have to automatically populate it based on when the status is changed to approved. So if you want to do this, obviously we have to create a new workflow.
+* Requirement - A workflow that Populates Approval Date automatically when the record is approved by the manager.
+* What is the trigger point here is status update.
+* Create new workflow - Trigger option - start when - Records field change -  Status reason other wise can select when record status change.
