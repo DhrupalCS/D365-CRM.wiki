@@ -194,3 +194,58 @@ document.write ("Hello World!")
 ### JAVASCRIPT – PLACEMENT
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/4c5d1be5-10aa-490f-910d-182dc6865010)
+
+
+### Variables
+* Variables are containers for data.
+* Like many other programming languages, JavaScript has variables. Variables can be thought of as named containers. You can place data into these containers and then refer to the data simply by naming the container.
+* Storing a value in a variable is called variable initialization. You can do variable initialization at the time of variable creation or at a later point in time when you need that variable.
+
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d81b77e5-fd60-4866-a41f-b3ad3b9c8e75)
+
+1. Null - x=null - Output = Null. Null means we know what value inside is Null value.
+2. Undefined - y=Undefined - Output = Undefined. don't know what's inside.
+
+* **Variable Rules**
+1. Variable names are case sensitive; “a” & “A” is different.
+2. Only letters, digits, underscore( _ ) and $ is allowed. (not even space)
+3. Only a letter, underscore( _ ) or $ should be 1st character.
+4. Reserved words cannot be variable names.
+
+* **Cases*
+1. **fullName**= We'll use this in JavaScript. CamelCase = If there is more than 1 word then all first letter of word will be capital except first word.
+2. fullname 
+3. full_name = Snake Case
+4. full-name = Kebab Case
+5. Fullname = Pascal Case
+
+* **let, const & var**
+1. **var** : Variable can be re-declared & updated. A global scope variable.
+2. **let** : Variable cannot be re-declared but can be updated. A block scope variable.
+3. **const** : Variable cannot be re-declared or updated. A block scope variable.
+
+1. var = ```var age = 12; 
+         var age = 15;
+         var age = 18;``` It will allow multiple times and call the last one. (re-declared & updated)
+2. let = ```let age = 12; 
+         let age = 15;
+         let age = 18;``` It will show error in code itself as red underlined as age is already declared.
+*        let age = 12; 
+         age = 15;
+         age = 18; It will allow as it is cannot be re-declared but can be updated.
+3. const = const = 15;
+           const = 14;
+           const = 19; It will shows error while running in browser as cannot be re-declared or updated. Prefer declare const keyword in capital.
+
+* If i declared a variable as let a; then when we print a then it'll show undefined as output.
+* Same way if i do const a; then it'll cause error as const should not be undefined.
+
+### Data Types
+* Primitive Types : Number, String, Boolean, Undefined, Null, BigInt, Symbol
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/e34de364-c7c8-4795-b078-dfa21796ed42)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/05c16ebb-b560-4200-9242-472921dcb6d6)
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/71572fcd-738b-4dcf-a31a-27e0a468fc7e)
+
