@@ -1294,3 +1294,74 @@ Steps are the individual units of business logic within a workflow. Each step re
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/247cc054-68e9-441c-a104-904e26b60028)
 
 * Save & Close - select this row and click add step - Update Record - Set Properties - Click on approval date label - form assistant - Before - Expense request - Approval date - add ok - save - activate - check on app - add record & refresh it few times as it runs on background so take few seconds to update.
+
+* **Wait Condition**
+* it will wait until this condition is satisfied. It is like a stopping the program execution at this point of time until the condition, whatever condition you write here, that is satisfied and when that is satisfied, then it will execute statement two and will come out of a wait condition and execute statement three. So in the wait condition, we are stopping the execution at this statement and will wait until the condition is satisfied, no matter you know, how much time it will take. The condition may be satisfied maybe, let's say after one hour or after a day or after a month also. So we are waiting until that point. Then only we are executing. Statement 2.
+* When are we going to use wait condition? = 
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/4afc7583-4872-4b67-ad6f-e19b7193405a)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/4c2ee190-2fe9-49a4-9f76-81dfb9ea9bdb)
+
+* Create 1 task then add wait condition after wait add first task name as above and fill all details & add another task.
+
+
+* **Timeout Condition**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/259bb6c4-b7cc-4f82-9762-f2deae5b1286)
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/0dd9dc9d-1cc3-4633-b731-1e0c503aa1b0)
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/b0fa06ab-e215-4c47-b0ec-8997ae5817e5)
+* For timeout - select wait condition - go inside process - timeout
+
+* **Introduction to BPF**
+* So far we discussed workflows, which is one type of process and the other type of process is a business process flow. Unlike workflows, these business process flows are visible in the UI. So these business process flows. In short, we call BPF.
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/945e380f-284b-494b-8668-9861e30ec673)
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/84fdc92b-b671-4a1d-8d6e-757684384fb7)
+* These are used to guide users through a series of business processes within the system. Each business process flow contains a series of stages, and each stage again contains a steps to complete.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/7b60cc8c-c121-4628-8515-4c64de935121)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/b02fe6b4-48e6-4f4c-bf7f-a9e7ab8e6e90)
+
+* So why do we use business process flows? We discussed that business process flows guide the people to work done very easily and also provides streamlined user experience that leads the people through the processes their organization has defined for interactions.
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/f4b5748a-32c7-41ab-9615-88add196b220)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/77664306-c96a-420f-b8da-ab0bee4344ab)
+
+* And here I have two options. One is a business process flow, which is classic, and the other one is run process. As task flow, do not select task flow because task flows are not being used anymore. So don't worry about this second option here. Always choose the first option.
+
+ 
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/26aa910a-5d00-4f47-9c31-899f4ef4b682)
+
+* It will open the UI where you can design the stages. So this is a business process flow designer. On the right hand side, you see components. All you have to do is simply drag and drop.
+
+* **BPF Extensions**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/eca59f11-abb4-4183-adea-d0f66bf80d67)
+
+* What you can do is we have something called workflow and action steps.? = Action step is nothing but actions which we haven't discussed. So actions are similar to workflows, so you can even trigger workflows and actions on stage entry on stage exit also. So instead of triggering on create record or on update of attribute, you can also run the workflows on stage entry on stage exit.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/531e6ade-b8f8-46f1-8763-64f905085502)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/39d4fdac-b8b3-484d-9a64-a0602af2e5f6)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/2fac4d65-a382-4986-b313-a069885e6a9d)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/31d9e338-b57f-4459-aad5-25d30b11c4ca)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/4bbea9d8-f209-4c67-a1ba-657fb83e33f0)
+
+
+### Power Automate
+
+* **Important changes (deprecations) in Power Automate**
+
+* Microsoft has deprecated the Dynamics 365 connector and introduced the new connector called "Microsoft Dataverse."
+
+* The Microsoft Dataverse connector is the latest one, and it comes with all the new features, performance improvements, and enhancements that Microsoft has developed. So, when building a new Microsoft Power Automate flow, make sure to use the "Microsoft Dataverse" connector to get the best experience and the latest capabilities.
+
+* Here's a list of updates for all the Microsoft Dataverse connectors:
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/acf94f5e-1042-45d8-b09d-410c36ed71ea)
+
+* Earlier, we used to call it Microsoft Flow. Now brand Microsoft Flow is no more. We are calling it Power automate. And if you remember this correctly, Power Automate is part of Microsoft Power platform. Power Automate is online workflow and integration service. So this is the important keyword to remember.
