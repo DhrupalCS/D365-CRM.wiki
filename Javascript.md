@@ -65,7 +65,7 @@ allows you to build interactivity into otherwise static HTML pages.
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/93a4766e-3f77-421c-9cbb-c0d5e67f6a60)
 
-### There's nothing you can't do with JS.
+* **There's nothing you can't do with JS.**
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/cda8c601-3fd4-46a8-ad2b-3f55c4d13bf8)
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/37c8f49e-6717-40de-839b-b24313ed19ac)
