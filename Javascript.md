@@ -242,10 +242,20 @@ document.write ("Hello World!")
 * Same way if i do const a; then it'll cause error as const should not be undefined.
 
 ### Data Types
-* Primitive Types : Number, String, Boolean, Undefined, Null, BigInt, Symbol
+* Primitive Datatypes : Number, String, Boolean, Undefined, Null, BigInt, Symbol
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/e34de364-c7c8-4795-b078-dfa21796ed42)
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/05c16ebb-b560-4200-9242-472921dcb6d6)
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/71572fcd-738b-4dcf-a31a-27e0a468fc7e)
 
+* Bigint = let a = bigint("123"); = Output = 123n -  So where there is bigint it'll show n at last.
+* Symbol = let b = symbol("Hello!"); = Output = Symbol(Hello!)
+
+* Non Primitive Datatypes : Objects Under that Arrays & Functions.
+* Objects - Collection of values.
+
+* **JavaScript Variable Scope**
+* The scope of a variable is the region of your program in which it is defined. JavaScript variables have only two scopes.
+1. **Global Variables**: A global variable has global scope which means it can be defined anywhere in your JavaScript code.
+2. **Local Variables**: A local variable will be visible only within a function where it is defined. Function parameters are always local to that function.
