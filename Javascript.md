@@ -253,7 +253,21 @@ document.write ("Hello World!")
 * Symbol = let b = symbol("Hello!"); = Output = Symbol(Hello!)
 
 * Non Primitive Datatypes : Objects Under that Arrays & Functions.
-* Objects - Collection of values.
+* Objects - Collection of values. key:value - name:Dhrupal
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/c54d4817-e0cd-45b5-8bb5-152ecc30bf8b)
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/c742a8f8-3e24-45e8-b7e7-636f29ca1553)
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/a84a4efb-96d7-4a9c-be8e-9d842440d6fb)
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/bf6fb14d-e3f5-4a28-a203-68c27c49920b)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/4153b43d-5ee8-4fdc-ba08-564693abeaf9)
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/dcfbadf5-9ff1-485b-8cab-4e57bd5fda57)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/147d5cf4-c78e-4977-b49c-e6c0670cc596)
+
+* let = can update
+* const = cannot update
+* const object = key, can update
 
 * **JavaScript Variable Scope**
 * The scope of a variable is the region of your program in which it is defined. JavaScript variables have only two scopes.
