@@ -1365,3 +1365,20 @@ Steps are the individual units of business logic within a workflow. Each step re
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/acf94f5e-1042-45d8-b09d-410c36ed71ea)
 
 * Earlier, we used to call it Microsoft Flow. Now brand Microsoft Flow is no more. We are calling it Power automate. And if you remember this correctly, Power Automate is part of Microsoft Power platform. Power Automate is online workflow and integration service. So this is the important keyword to remember.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/53941b56-28a0-46bf-af8d-d75cbab74271)
+
+* What is an integration service here? = For example, you can take data from one application and you can push the data to other application. So you can connect not only Microsoft applications, but also a lot of other applications. You can push data from one application and other applications can receive the data.
+
+* **Cobnnectors**
+* So if you go to connectors. Connectors are nothing but the applications to which you can connect your flow. And there are hundreds of connectors guys, and there are Microsoft connectors and non-microsoft connectors also such as Twitter. And if you scroll down, you can see applications like Google and you can see things like Slack GitHub. So these are all the other applications. So basically all these applications can be integrated by using flows.
+
+* One example I can give you now, for example, let's say when someone tweets it, then you want to store that tweet within Dynamics 365. Yes, that is possible without writing a single line of code because you can leverage Twitter connector in that case.
+
+* And also you can leverage dynamics 365. So if you search here, you can find Dynamics 365 Connector. This is the dynamic 365 connector. If you open the connector here, every flow has something called trigger guys. It is similar to our classic workflows. If you try to recollect classic workflow and that can be started from a trigger, right? So here also you can trigger flow from these actions within dynamics. For example, when a record is created, when a record is deleted, updated, and when a record is created slash updated.
+
+* **Types of Flow**
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/58a1a858-f367-4589-8568-32ba37e94628)
+
+1. One is automated flow, which works based on the trigger. You can read this triggered by a designated event and instant flow.
