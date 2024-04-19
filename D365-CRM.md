@@ -1382,3 +1382,8 @@ Steps are the individual units of business logic within a workflow. Each step re
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/58a1a858-f367-4589-8568-32ba37e94628)
 
 1. One is automated flow, which works based on the trigger. You can read this triggered by a designated event and instant flow.
+2. this instant flow is nothing but like an on demand. So you have to click the button. Then only it will fire.
+3. the scheduled work flow is that runs it is scheduled interval that you can schedule.
+4. UI flow is something which uses robotic process automation. This is a bit advanced and this is something new which has been introduced recently.
+
+* **Instant Flow**
