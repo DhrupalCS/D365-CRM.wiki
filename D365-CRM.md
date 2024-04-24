@@ -1370,15 +1370,41 @@ Steps are the individual units of business logic within a workflow. Each step re
 
 * What is an integration service here? = For example, you can take data from one application and you can push the data to other application. So you can connect not only Microsoft applications, but also a lot of other applications. You can push data from one application and other applications can receive the data.
 
-* **Cobnnectors**
-* So if you go to connectors. Connectors are nothing but the applications to which you can connect your flow. And there are hundreds of connectors guys, and there are Microsoft connectors and non-microsoft connectors also such as Twitter. And if you scroll down, you can see applications like Google and you can see things like Slack GitHub. So these are all the other applications. So basically all these applications can be integrated by using flows.
+* **Connectors**
+
+* So if you go to connectors. Connectors are nothing but the applications to which you can connect your flow. And there are hundreds of connectors guys, and there are Microsoft connectors and non-Microsoft connectors also such as Twitter. And if you scroll down, you can see applications like Google and you can see things like Slack GitHub. So these are all the other applications. So basically all these applications can be integrated by using flows.
 
 * One example I can give you now, for example, let's say when someone tweets it, then you want to store that tweet within Dynamics 365. Yes, that is possible without writing a single line of code because you can leverage Twitter connector in that case.
 
 * And also you can leverage dynamics 365. So if you search here, you can find Dynamics 365 Connector. This is the dynamic 365 connector. If you open the connector here, every flow has something called trigger guys. It is similar to our classic workflows. If you try to recollect classic workflow and that can be started from a trigger, right? So here also you can trigger flow from these actions within dynamics. For example, when a record is created, when a record is deleted, updated, and when a record is created slash updated.
 
+* A Power Platform connector allows the underlying service to talk to Microsoft Power Automate, Microsoft Power Apps, and Azure Logic Apps. It provides a way for users to connect their accounts and leverage a set of prebuilt actions and triggers to build their apps and workflows.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/f7c49d54-ae02-4ad0-9b5e-c8a41affb168)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/920e6b5f-5537-4769-99c0-32af9ce92144)
+
+* **Connectors architecture**
+
+* Each connector offers a set of operations classified as actions and triggers. Once you connect to the underlying service, these operations can be easily leveraged within your apps and workflows.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/069e0541-52ce-4aa7-b5ec-f9849787ca74)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/e7455a3c-7e48-42fb-8b69-d3240d25d6ec)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/77b574f5-d392-4c61-b578-f784c1bb1a24)
+
+
+
+
+
 * **Types of Flow**
 
+1. Cloud flows
+2. Desktop flows
+3. Business process flows
+
+1. Cloud Flows - Create a cloud flow when you want your automation to be triggered either automatically, instantly, or via a schedule.
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/58a1a858-f367-4589-8568-32ba37e94628)
 
 1. One is automated flow, which works based on the trigger. You can read this triggered by a designated event and instant flow.
@@ -1386,5 +1412,66 @@ Steps are the individual units of business logic within a workflow. Each step re
 3. the scheduled work flow is that runs it is scheduled interval that you can schedule.
 4. UI flow is something which uses robotic process automation. This is a bit advanced and this is something new which has been introduced recently.
 
-* **Instant Flow**
-.
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/c58daadd-18e9-4286-a4e9-9b85ba55e2c4)
+
+* **Find your flows easily**
+* You might have a need to find a flow within a large number of flows. Finding your flows is easy—just use the search box on the Cloud flows, Desktop flows, or Shared with me tab to display only flows that match the search terms you enter.
+
+* **Note** - The search filter finds only flows that have been loaded into the page. If you don't find your flow, try selecting Load more at the bottom of the page.
+
+* **More options to find your flow**
+* If you can't find your flow, try one of the options in the following table.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/131ef457-58a5-48ea-bb25-cafd70e0576e)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/9639d953-8d90-4753-9783-47194eec5143)
+
+* **Cloud Flow Designer**
+
+* The following screenshot shows the features of the AI-powered cloud flows designer.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/b783583b-de5d-4f46-8b81-17cb92e2b415)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/2e95a20b-f0bb-4713-8f4e-3750ea4be767)
+
+* **Triggers**
+
+* A trigger is an event that starts a cloud flow. For example, you want to get a notification in Microsoft Teams when someone sends you an email. In this case, receiving an email is the trigger that starts this flow.
+* Power Automate offers connectors to services such as SharePoint and Outlook. Most connectors offer prebuilt triggers that you can use to start your flows. Here's a partial look at the triggers that Office 365 Outlook connector provides by default.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/4b171d29-30ed-4224-ad95-9cb690f5ae96)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d8fdbba9-818d-4cbf-b442-3bc94d20dcc0)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/050cb032-3f76-4bc2-ab3d-151c47ef4679)
+
+* **how to integrate Power Automate flows with Dataverse?**
+
+* With Microsoft Dataverse, you can store and manage data for business applications and integrate natively with other Microsoft Power Platform services like Power BI, Power Apps, Microsoft Copilot Studio, and AI Builder from your cloud flows.
+
+* The Microsoft Dataverse connector provides several triggers to start your flows and many actions that you can use to create or update data in Dataverse while your flows run. You can use Dataverse actions even if your flows don't use a trigger from the Dataverse connector.
+
+* Use the Microsoft Dataverse connector to create cloud flows that start when data changes in Dataverse tables and custom messages. For example, you can send an email whenever a row gets updated in Dataverse.
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/371d9c5d-773b-4185-87f8-f559710b55b2)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/9963787c-4128-40f0-affe-776918001f73)
+
+* **Trigger flows when a row is added, modified, or deleted**
+
+* The When a row is added, modified or deleted trigger runs a flow whenever a row of a selected table and scope changes or is created.
+
+* The following information is required to use the When a row is added, modified or deleted trigger.
+1. Trigger condition
+2. Table name
+3. Scope
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/990f3976-8577-4df1-9302-9de52b671315)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/16d7c970-7867-4e38-89c1-54e20c5d9b27)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/159c3a6c-8459-46b2-b0e3-d9866e9afe01)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/f9950c24-48bf-4eea-92d3-1b4a4df0a105)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d33f3024-3a8a-40aa-a491-1ba3c5eb6eb6)
