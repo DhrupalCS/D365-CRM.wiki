@@ -1475,3 +1475,16 @@ Steps are the individual units of business logic within a workflow. Each step re
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/f9950c24-48bf-4eea-92d3-1b4a4df0a105)
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d33f3024-3a8a-40aa-a491-1ba3c5eb6eb6)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/cd65a27c-81cb-4eb9-89ac-638567a3fe6c)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/8b4ae79f-6138-4d9c-9851-027b734992bd)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/41024056-6d8a-40ba-a332-e1b4dda21ba7)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/7ea55bd0-726a-445e-9d98-05924d2d4f0a)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/deb19146-c7b9-4b90-9f48-69d9414e5eac)
+
+![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/a389dd19-8e64-47dc-8d7a-d699ff3cc0fd)
+
