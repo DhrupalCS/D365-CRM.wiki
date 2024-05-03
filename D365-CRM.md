@@ -695,7 +695,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * When i select married it gets enable and i add some anniversary date - and sudden i change to single then it gets disable but that date still shows.
 * For that add one more action before locking - set field value - anniversary - clear.
 
-### Scope of Business Rules
+* Scope of Business Rules
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/604eebb1-0157-44e6-b408-02f8884b52a2)
 
