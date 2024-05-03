@@ -1099,7 +1099,7 @@ Now here, let us assume that i don't have admin privilege. (I means Satish) I'm 
 * **Creating an Interactive Dashboards**
 Go to solutions -  app -  account - inside dashboards
 
-### Introduction to Processes
+### Introduction to Processes (As Course Video)
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/c916e2c7-71af-400b-8833-8e3c42a788b8)
 
@@ -1351,6 +1351,8 @@ Steps are the individual units of business logic within a workflow. Each step re
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/4bbea9d8-f209-4c67-a1ba-657fb83e33f0)
 
+
+### Introduction of Processes (As Documentation)
 
 ### Power Automate
 
