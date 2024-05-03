@@ -92,7 +92,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * It also serves as a container to separate apps that might have different roles, security requirements, or target audiences. 
 * One environment can have many solutions, and one solution can be imported to many environments.
 
-### Create new Environment
+* Create new Environment
 * Create & Save
 * Open that Instance
 * So this is going to be your environment URL, right click on this environment URL here. Then you are redirected to this sub page where you see all the dynamic c65 apps and also you find some of the pre-built apps are built by Microsoft and which are available only in the trial version because we have chosen these apps as well while creating the trial.
@@ -197,7 +197,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/22c1d389-8a9b-40c4-b8eb-09cd9473d656)
 
-### Components of Dataverse
+*  Components of Dataverse
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/ced0c06b-9ac4-4716-a00a-8e60f3756ff2)
 
@@ -218,7 +218,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/caa3e653-abab-44e1-b1d1-1275c0244d87)
 
-### What does Solution Contain?
+* What does Solution Contain?
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/17cbbb5b-1778-43f9-b8c9-148f29708b14)
 
@@ -229,7 +229,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * also we have JavaScript that you can write and html also we have so we have a lot of custom code that you can write to extend the business logic of the product. Even that can be part of your solution. 
 * So you don't need to do these things on in every environment. So you do it in one environment like dev and you migrate it to all other environments during the deployment process.
 
-### Types of Solution
+* Types of Solution
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/d8e9d59a-a032-426e-a966-7363abbf90ba)
 
 * Default Solution - So a default solution is the solution that is there in each environment or each instance. So this is the solution that is given each instance. So within the default solution it will have all the customizable components of common data service.
@@ -237,7 +237,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * Components are customizable.
 * Can be used in managed & unmanaged Solutions.
 
-### Creating Solution and Publisher
+* Creating Solution and Publisher
 * To create a solution, we need one component called publisher.
 
 * **Tips**
@@ -254,7 +254,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 2. Each solution requires a solution publisher. Otherwise you cannot create a solution.
 3. Publisher provides a common customization prefix and the option value prefix.
 
-### Creating a Model-Driven app
+* Creating a Model-Driven app
 
 * A model driven app provides a user interface for your tables in the dataverse(CDS)
 * The advantage of model driven app is that it provides a consistent UI for all the tables inside your Dataverse or CDS. So it provides rich components and functional focused, unified interface even for your custom entities as well.
@@ -262,7 +262,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * Go to make.powerapps.com
 * Create App
 
-### Command Bar in Modern App Designer
+* Command Bar in Modern App Designer
 * **Types**
 1. Main Grid
 2. Main Form
@@ -393,12 +393,12 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/3bb6cf5d-0118-4b47-949f-0dc80b909a0b)
 
-## Relationships
-### Introduction to Relationships
+### Relationships
+* Introduction to Relationships
 * Entities relationship define how records can be related to each other in the database.
 * Similar to database relationships but very easy to create.
 
-### Types of entity Relationships
+* Types of entity Relationships
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/b07bc439-6e26-4b23-b739-02b0b45fefd9)
 
@@ -426,7 +426,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 
 * See here you have contacts sub grid. So sub grid is attached to the primary entity, which is account in this case. So the sub grid looks like this.
 
-### Creating a 1 to N Relationship
+* Creating a 1 to N Relationship
 * Go to the case study of that two expense table.
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/a29515ae-0cdd-4bb1-ba7e-5451ccb89692)
@@ -442,7 +442,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * Open expense Item Form - now you can see expense item into that add that column & Save all.
 * Open App - Hard Refresh - Add data in expense request - from Sub grid add expense item & save. Check in expense item table whether it got added or not.
 
-### Introduction to Relationship Behaviour
+* Introduction to Relationship Behaviour
 * When an action is performed on the primary (Parent) record, what happens to its related records?
 * For example, if you take a, you know, expense request and expense item relationship, so when you delete expense request record, so what should happen to all its related expense item records? Those records should be deleted or you want to retain those records. So these are the configurations that you need to set similarly to delete.
 * We also have assign assignments change of owner, right? So when you assign an expense request record to your colleague. So what should happen to all its related expense item records?
@@ -471,14 +471,14 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * Sharing - Sharing is nothing but transferring your permissions on the record to the other user.
 * Reparent - Reparent is when the lookup value is changed in the related entity, then what should happen?
 
-### Relationship Behaviour Case Study Northwind Approach
+* Relationship Behaviour Case Study Northwind Approach
 * Go to Case Study
 * we already created a 1 to N relationship.
 * Now we configure the behaviors for that relationship.
 * So the **requirement **says that the app should not allow you to delete expense requests if there are related expense item records.
 * Type - Referential. Delete - Restrict
 
-### Relationship Mapping
+* Relationship Mapping
 
 * The relationship mapping allows a related entity record to auto populate data from primary record.
 * Mapping Fields can be a huge time saver.
@@ -505,7 +505,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/dfd1da89-0230-441d-8a45-6ea863e9bc93)
 
-### Introduction to Hierarchy Relationship
+* Introduction to Hierarchy Relationship
 * This lecture is part of one to many relationship within 1 to N. There could be self relationship. So self relationship is nothing but primary entity, secondary entity. Both are actually the same entity.
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/677aef3a-afdb-4b17-92dc-93b913879c14)
 
@@ -515,7 +515,7 @@ Step 10: **Sales Business Process** - Business can define a process flow so that
 * Another example I could say is product. Okay, product to product is also a self relationship. So when there is a self relationship, you can visualize the hierarchy of it.
 * For example, you know, you just go to all accounts here. When you open this before the record label, you see these icons here, hierarchy icons. So click on one of the hierarchy here. And it will show you the relationship between the records.
 
-### Many to Many Relationships
+* Many to Many Relationships
 * Many to One - Many to one relationship is just 1 to n relationship viewed from other entity.
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/7a5aea20-3280-466f-a0c5-d36117dc8c5e)
