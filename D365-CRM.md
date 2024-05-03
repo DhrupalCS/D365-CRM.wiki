@@ -1488,3 +1488,9 @@ Steps are the individual units of business logic within a workflow. Each step re
 
 ![image](https://github.com/DhrupalCS/D365-CRM/assets/138115821/a389dd19-8e64-47dc-8d7a-d699ff3cc0fd)
 
+
+
+
+
+### Variable Actions
+
